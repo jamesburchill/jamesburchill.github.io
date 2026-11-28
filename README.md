@@ -15,7 +15,7 @@ products, writing, and frameworks. GitHub Pages publishes this repository at
 - `mcp/`: public MCP connection guide, including Claude custom-connector steps.
 - `mcp/privacy/`: privacy policy scoped to the public MCP service.
 - `driftinel/`: redirect to the standalone product site.
-- `blind-squirrel-method/`: ungated book page, titled cover and the PDF compiled from Scrivener.
+- `blind-squirrel-method/`: book landing page with a free PDF download and an Amazon Canada paperback link.
 
 The homepage gives Systems Architect and Bestselling Author & Instructor
 equal prominence. Its Systems & Products section directs visitors to James Media
