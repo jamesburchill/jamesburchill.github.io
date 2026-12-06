@@ -26,3 +26,21 @@
 
 /* Give the curiosity heading a full phrase on desktop; wrap naturally below. */
 @media(min-width:1051px){.about-layout{grid-template-columns:1.3fr 1fr;gap:60px}}
+
+/* Bookkeeper Bound feature */
+.bookkeeper-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.jmg-note {
+  margin: 22px 0 0;
+  max-width: 68ch;
+  color: var(--muted);
+}
+@media (max-width: 760px) {
+  .bookkeeper-illustration {
+    max-width: 330px;
+    margin: 8px auto 0;
+  }
+}

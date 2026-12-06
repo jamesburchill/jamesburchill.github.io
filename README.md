@@ -1,8 +1,8 @@
 # jamesburchill.com
 
 Personal website for James Burchill: Systems Architect and
-Bestselling Author & Instructor, with a balanced introduction to his systems work,
-products, writing, and frameworks. GitHub Pages publishes this repository at
+Bestselling Author & Instructor, with an introduction to his AI-powered software products, systems work,
+writing, and frameworks. GitHub Pages publishes this repository at
 [https://jamesburchill.com/](https://jamesburchill.com/).
 
 ## Contents
@@ -18,9 +18,10 @@ products, writing, and frameworks. GitHub Pages publishes this repository at
 - `blind-squirrel-method/`: book landing page with a free PDF download and an Amazon Canada paperback link.
 
 The homepage gives Systems Architect and Bestselling Author & Instructor
-equal prominence. Its Systems & Products section directs visitors to James Media
-Group for products and consulting, followed by links to The Vault and Because
-Drift Happens. A navy strip links to the existing public MCP guide.
+equal prominence. Its Systems & Products section features Bookkeeper Bound and
+links directly to its product website. It also links to the James Media Group
+company site and product directory. The Vault and Because Drift Happens remain
+in the writing section. A navy strip links to the existing public MCP guide.
 Warm-white reading surfaces, midnight navy, deep teal on light backgrounds, and
 bright teal on navy connect the personal identity with JMG. James's real portrait
 and serif name/heading treatment retain the site's personal, editorial character.
