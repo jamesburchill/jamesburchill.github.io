@@ -108,3 +108,10 @@
   max-width: 78ch;
   text-wrap: pretty;
 }
+
+.vault-card { position: relative; }
+.vault-card h3 { color: var(--teal); }
+.vault-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: auto; }
+.vault-actions .text-link { gap: 10px; }
+.vault-actions .explore-vault::after { content: ""; position: absolute; inset: 0; }
+.vault-actions .vault-email { position: relative; }
