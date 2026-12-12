@@ -72,3 +72,19 @@
     height: 96px;
   }
 }
+
+.programmable-feature img {
+  width: min(100%, 290px);
+  justify-self: center;
+  border-radius: 50%;
+}
+.programmable-feature h3 {
+  text-wrap: balance;
+}
+@media (max-width: 760px) {
+  .programmable-feature img {
+    width: 140px;
+    grid-row: 1;
+    margin-bottom: 12px;
+  }
+}

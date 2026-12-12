@@ -18,8 +18,8 @@ writing, and frameworks. GitHub Pages publishes this repository at
 - `blind-squirrel-method/`: book landing page with a free PDF download and an Amazon Canada paperback link.
 
 The homepage gives Systems Architect and Bestselling Author & Instructor
-equal prominence. Its Systems & Products section features RememberThis.Email and
-links directly to its product website. It also links to the James Media Group
+equal prominence. Its Systems & Products section features The Programmable Business and
+links to the field guide. RememberThis.Email remains in Selected experience. It also links to the James Media Group
 company site and product directory. The Vault and Because Drift Happens remain
 in the writing section. A navy strip links to the existing public MCP guide.
 Warm-white reading surfaces, midnight navy, deep teal on light backgrounds, and
