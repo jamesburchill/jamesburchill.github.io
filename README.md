@@ -18,10 +18,11 @@ writing, and frameworks. GitHub Pages publishes this repository at
 - `blind-squirrel-method/`: book landing page with a free PDF download and an Amazon Canada paperback link.
 
 The homepage gives Systems Architect and Bestselling Author & Instructor
-equal prominence. Its Systems & Products section features The Programmable Business and
-links to the field guide. RememberThis.Email remains in Selected experience. It also links to the James Media Group
-company site and product directory. The Vault and Because Drift Happens remain
-in the writing section. A navy strip links to the existing public MCP guide.
+equal prominence. The Programmable Business is the current focus, with links
+to the field guide, James Media Group and its product directory.
+RememberThis.Email remains in Selected experience. “The thinking behind the
+work” connects Because Drift Happens and The Vault to The Programmable
+Business. A navy strip links to the existing public MCP guide.
 Warm-white reading surfaces, midnight navy, deep teal on light backgrounds, and
 bright teal on navy connect the personal identity with JMG. James's real portrait
 and serif name/heading treatment retain the site's personal, editorial character.
