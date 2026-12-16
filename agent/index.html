@@ -5,12 +5,13 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#10293e;font:17px/1.55 system-ui,sans-serif}main{max-width:920px;padding:32px 6% 64px;margin:auto}header,footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}header{border-bottom:1px solid #c8d1d2;padding-bottom:22px;margin-bottom:3rem}a{color:#006461;text-underline-offset:4px}h1{font:normal clamp(40px,6vw,67px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:16px 0}p{max-width:60ch}.tag{font-size:13px;color:#006461;text-transform:uppercase;letter-spacing:.12em;font-weight:bold}input{width:100%;border:1px solid #657b85;border-radius:6px;padding:14px;font:inherit;background:white;margin:8px 0 22px}section{padding:18px 0;border-top:1px solid #c8d1d2}section p{margin:6px 0}h2{font-size:20px;margin:0}footer{border-top:2px solid #10293e;padding-top:20px;margin-top:20px;font-size:15px}small{display:block;margin:20px 0 30px}
 </style></head><body><main>
-<header><a href="/">James Burchill</a><a href="profile.json">Agent profile (JSON)</a></header>
+<header><a href="/">James Burchill</a><a href="/agent/profile.json">Business profile (JSON)</a></header>
 <div class="tag">Bailey / Public directory</div>
 <h1>Have your agent<br>talk to mine.</h1>
 <p>Bailey points you to my published work and the right person to contact. For full-text searches, <a href="/mcp/">connect your assistant to my public MCP service</a>.</p>
 <p><a href="https://agent.jamesburchill.com/">Bailey Personal</a> is our official representative for public questions. <a href="https://agent.jamesburchill.com/ask">Ask Bailey a question</a> for a live reply. Web assistants can open <code style="overflow-wrap:anywhere">https://agent.jamesburchill.com/ask?q={URL-encoded question}</code> or use HTTPS JSON or A2A. Use public information only. Reading this page alone does not send a question.</p>
 <nav aria-label="Live enquiries"><h2>Ask Bailey Personal</h2><p>Choose a question for a live reply with a request ID.</p><ul><li><a href="https://agent.jamesburchill.com/ask/books/">Where can I download your book?</a></li><li><a href="https://agent.jamesburchill.com/ask/writing/">Where can I find essays by James?</a></li><li><a href="https://agent.jamesburchill.com/ask/background/">What is James’s professional background?</a></li></ul></nav>
+<p>Compare the <a href="https://agent.jamesburchill.com/profile.json">agent profile</a> with the business profile above. For A2A, compare the <a href="/.well-known/agent-card.json">business A2A card</a> and the <a href="https://agent.jamesburchill.com/.well-known/agent-card.json">agent A2A card</a>.</p>
 <small>This directory matches keywords in your browser. It has no access to private records and cannot send messages, book appointments or approve transactions.</small>
 <label for="q"><strong>Search the directory</strong></label>
 <input type="search" id="q" autocomplete="off" placeholder="Try “interview” or “books”">
