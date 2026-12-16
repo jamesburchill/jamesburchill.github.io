@@ -274,3 +274,5 @@ platform caches.
 The /agent/ directory mirrors the permanent public question links in https://agent.jamesburchill.com/sitemap.xml. It keeps its browser search and links to https://agent.jamesburchill.com/ for public enquiries. Keep agent/profile.json in sync with the live public profile. Withdraw the service link and restore the static profile before retiring the host.
 
 The directory links both copies of the profile and A2A card. The public /.well-known/agent-card.json mirrors the agent host. Remove the website copy before disabling A2A.
+
+The public directory links all eight permanent questions. Keep the searchable summaries, social preview, prices where applicable and both JSON mirrors aligned with the deployed representative.

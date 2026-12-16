@@ -8,39 +8,51 @@
   "topics": [
     {
       "title": "Writing and research",
-      "description": "Search the Vault for essays on AI, business systems and automation.",
+      "description": "Browse James’s essays on AI, automation and business systems in the Vault. Search by topic or title.",
       "url": "https://vault.jamesburchill.com/search/",
       "keywords": "writing essays published articles research vault governance"
     },
     {
       "title": "Books",
-      "description": "Read The Blind Squirrel Method and get the free PDF.",
+      "description": "Read The Blind Squirrel Method and download the free PDF from the book page.",
       "url": "https://jamesburchill.com/blind-squirrel-method/",
       "keywords": "books blind squirrel method pdf download"
     },
     {
       "title": "Background",
-      "description": "Explore James’s work as a systems architect, author and instructor.",
+      "description": "James Burchill is a systems architect, entrepreneur, author and instructor. He designs software and business systems, builds products at James Media Group and writes about the Programmable Business.",
       "url": "https://jamesburchill.com/about/",
       "keywords": "background bio experience author instructor architect biography"
     },
     {
       "title": "Commercial enquiries",
-      "description": "Ask James Media Group about a product, consulting or a project.",
-      "url": "https://jamesmediagroup.ca/agent/",
+      "description": "For commercial work, start with James Media Group. Describe the process, the problem and the result you want. JMG offers a complimentary 45-minute business process review. Email info@jamesmediagroup.ca to discuss scope and fees.",
+      "url": "https://jamesmediagroup.ca/services/",
       "keywords": "commercial sales business services project consulting software quote pricing products"
     },
     {
       "title": "Interviews and availability",
-      "description": "Email James to request an interview or check availability. Bailey cannot see his calendar.",
+      "description": "Email hello@jamesburchill.com about speaking, an interview or availability. Include the topic, audience, format and dates. James confirms availability and fees personally. Bailey cannot see his calendar.",
       "url": "mailto:hello@jamesburchill.com",
       "keywords": "interview speaker availability schedule meeting contact email calendar podcast"
     },
     {
       "title": "Vault search for automation",
-      "description": "Read the Vault article on automation and AI fatigue.",
+      "description": "Read “When Automation Becomes Noise” for James’s perspective on AI fatigue and when automation is worth the interruption.",
       "url": "https://vault.jamesburchill.com/content/2025/07/when-automation-becomes-noise-fighting-ai-fatigue-with-meaningful-tech/",
       "keywords": "automation"
+    },
+    {
+      "title": "The Programmable Business",
+      "description": "James’s field guide explores how to express business promises, decisions and limits in software. It looks at how businesses can adapt while people keep control. Start with the manifesto and examples.",
+      "url": "https://theprogrammablebusiness.com/",
+      "keywords": "programmable business manifesto"
+    },
+    {
+      "title": "Teaching",
+      "description": "James is an author and instructor. For a current list of courses, topics or training options, email hello@jamesburchill.com. I cannot verify current enrolment or dates.",
+      "url": "mailto:hello@jamesburchill.com",
+      "keywords": "courses teaching training"
     }
   ],
   "capabilities": [
@@ -49,7 +61,9 @@
     "Background",
     "Commercial enquiries",
     "Interviews and availability",
-    "Vault search for automation"
+    "Vault search for automation",
+    "The Programmable Business",
+    "Teaching"
   ],
   "interfaces": [
     {
@@ -82,7 +96,7 @@
       "method": "POST",
       "authentication": "None for public questions. Do not include private details.",
       "documentation": "https://agent.jamesburchill.com/",
-      "instructions": "Send one q field as application/x-www-form-urlencoded. Returns an HTML reply with a request ID."
+      "instructions": "Send one q field as application/x-www-form-urlencoded. Returns an HTML reply with a request ID. Each question stands alone."
     }
   ],
   "address": "https://agent.jamesburchill.com",

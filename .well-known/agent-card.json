@@ -1,7 +1,7 @@
 {
   "name": "Bailey Personal",
   "description": "James Burchill public enquiries. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
-  "version": "0.1.0-rc.5.1",
+  "version": "0.1.0-rc.6",
   "supportedInterfaces": [
     {
       "url": "https://agent.jamesburchill.com/a2a",
@@ -24,7 +24,7 @@
     {
       "id": "info-0",
       "name": "Writing and research",
-      "description": "Search the Vault for essays on AI, business systems and automation.",
+      "description": "Browse James’s essays on AI, automation and business systems in the Vault. Search by topic or title.",
       "tags": [
         "writing",
         "essays",
@@ -38,7 +38,7 @@
     {
       "id": "info-1",
       "name": "Books",
-      "description": "Read The Blind Squirrel Method and get the free PDF.",
+      "description": "Read The Blind Squirrel Method and download the free PDF from the book page.",
       "tags": [
         "books",
         "blind",
@@ -51,7 +51,7 @@
     {
       "id": "info-2",
       "name": "Background",
-      "description": "Explore James’s work as a systems architect, author and instructor.",
+      "description": "James Burchill is a systems architect, entrepreneur, author and instructor. He designs software and business systems, builds products at James Media Group and writes about the Programmable Business.",
       "tags": [
         "background",
         "bio",
@@ -65,7 +65,7 @@
     {
       "id": "info-3",
       "name": "Commercial enquiries",
-      "description": "Ask James Media Group about a product, consulting or a project.",
+      "description": "For commercial work, start with James Media Group. Describe the process, the problem and the result you want. JMG offers a complimentary 45-minute business process review. Email info@jamesmediagroup.ca to discuss scope and fees.",
       "tags": [
         "commercial",
         "sales",
@@ -82,7 +82,7 @@
     {
       "id": "info-4",
       "name": "Interviews and availability",
-      "description": "Email James to request an interview or check availability. Bailey cannot see his calendar.",
+      "description": "Email hello@jamesburchill.com about speaking, an interview or availability. Include the topic, audience, format and dates. James confirms availability and fees personally. Bailey cannot see his calendar.",
       "tags": [
         "interview",
         "speaker",
@@ -98,9 +98,29 @@
     {
       "id": "info-5",
       "name": "Vault search for automation",
-      "description": "Read the Vault article on automation and AI fatigue.",
+      "description": "Read “When Automation Becomes Noise” for James’s perspective on AI fatigue and when automation is worth the interruption.",
       "tags": [
         "automation"
+      ]
+    },
+    {
+      "id": "info-6",
+      "name": "The Programmable Business",
+      "description": "James’s field guide explores how to express business promises, decisions and limits in software. It looks at how businesses can adapt while people keep control. Start with the manifesto and examples.",
+      "tags": [
+        "programmable",
+        "business",
+        "manifesto"
+      ]
+    },
+    {
+      "id": "info-7",
+      "name": "Teaching",
+      "description": "James is an author and instructor. For a current list of courses, topics or training options, email hello@jamesburchill.com. I cannot verify current enrolment or dates.",
+      "tags": [
+        "courses",
+        "teaching",
+        "training"
       ]
     }
   ]
