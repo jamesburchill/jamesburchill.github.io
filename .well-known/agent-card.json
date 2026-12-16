@@ -1,0 +1,107 @@
+{
+  "name": "Bailey Personal",
+  "description": "James Burchill public enquiries. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
+  "version": "0.1.0-rc.1",
+  "supportedInterfaces": [
+    {
+      "url": "https://agent.jamesburchill.com/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "documentationUrl": "https://agent.jamesburchill.com/",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "info-0",
+      "name": "Writing and research",
+      "description": "Search the Vault for essays on AI, business systems and automation.",
+      "tags": [
+        "writing",
+        "essays",
+        "published",
+        "articles",
+        "research",
+        "vault",
+        "governance"
+      ]
+    },
+    {
+      "id": "info-1",
+      "name": "Books",
+      "description": "Read The Blind Squirrel Method and get the free PDF.",
+      "tags": [
+        "books",
+        "blind",
+        "squirrel",
+        "method",
+        "pdf",
+        "download"
+      ]
+    },
+    {
+      "id": "info-2",
+      "name": "Background",
+      "description": "Explore James’s work as a systems architect, author and instructor.",
+      "tags": [
+        "background",
+        "bio",
+        "experience",
+        "author",
+        "instructor",
+        "architect",
+        "biography"
+      ]
+    },
+    {
+      "id": "info-3",
+      "name": "Commercial enquiries",
+      "description": "Ask James Media Group about a product, consulting or a project.",
+      "tags": [
+        "commercial",
+        "sales",
+        "business",
+        "services",
+        "project",
+        "consulting",
+        "software",
+        "quote",
+        "pricing",
+        "products"
+      ]
+    },
+    {
+      "id": "info-4",
+      "name": "Interviews and availability",
+      "description": "Email James to request an interview or check availability. Bailey cannot see his calendar.",
+      "tags": [
+        "interview",
+        "speaker",
+        "availability",
+        "schedule",
+        "meeting",
+        "contact",
+        "email",
+        "calendar",
+        "podcast"
+      ]
+    },
+    {
+      "id": "info-5",
+      "name": "Vault search for automation",
+      "description": "Read the Vault article on automation and AI fatigue.",
+      "tags": [
+        "automation"
+      ]
+    }
+  ]
+}
