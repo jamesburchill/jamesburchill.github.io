@@ -1,0 +1,44 @@
+{
+  "name": "Bailey",
+  "represents": "James Burchill",
+  "website": "https://jamesburchill.com",
+  "scope": "Public information and referrals only. No bookings, purchases, quotes or commitments.",
+  "contact": "hello@jamesburchill.com",
+  "mcp": {
+    "url": "https://mcp.jamesburchill.com",
+    "guide": "https://jamesburchill.com/mcp/",
+    "transport": "streamable-http"
+  },
+  "topics": [
+    {
+      "title": "Writing and research",
+      "description": "Search the Vault for essays on AI, business systems and automation.",
+      "url": "https://vault.jamesburchill.com/search/",
+      "keywords": "writing essays published articles research vault governance automation"
+    },
+    {
+      "title": "Books",
+      "description": "Read The Blind Squirrel Method and get the free PDF.",
+      "url": "https://jamesburchill.com/blind-squirrel-method/",
+      "keywords": "books blind squirrel method pdf download"
+    },
+    {
+      "title": "Background",
+      "description": "Explore James’s work as a systems architect, author and instructor.",
+      "url": "https://jamesburchill.com/about/",
+      "keywords": "background bio experience author instructor architect biography"
+    },
+    {
+      "title": "Commercial enquiries",
+      "description": "Ask James Media Group about a product, consulting or a project.",
+      "url": "https://jamesmediagroup.ca/agent/",
+      "keywords": "commercial sales business services project consulting software quote pricing products"
+    },
+    {
+      "title": "Interviews and availability",
+      "description": "Email James to request an interview or check availability. Bailey cannot see his calendar.",
+      "url": "mailto:hello@jamesburchill.com",
+      "keywords": "interview speaker availability schedule meeting contact email calendar podcast"
+    }
+  ]
+}

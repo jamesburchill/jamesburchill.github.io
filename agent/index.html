@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bailey | James Burchill public agent directory</title>
+<link rel="canonical" href="https://jamesburchill.com/agent/"><link rel="alternate" type="application/json" href="profile.json">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#10293e;font:17px/1.55 system-ui,sans-serif}main{max-width:920px;padding:32px 6% 64px;margin:auto}header,footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}header{border-bottom:1px solid #c8d1d2;padding-bottom:22px;margin-bottom:3rem}a{color:#006461;text-underline-offset:4px}h1{font:normal clamp(40px,6vw,67px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:16px 0}p{max-width:60ch}.tag{font-size:13px;color:#006461;text-transform:uppercase;letter-spacing:.12em;font-weight:bold}input{width:100%;border:1px solid #657b85;border-radius:6px;padding:14px;font:inherit;background:white;margin:8px 0 22px}section{padding:18px 0;border-top:1px solid #c8d1d2}section p{margin:6px 0}h2{font-size:20px;margin:0}footer{border-top:2px solid #10293e;padding-top:20px;margin-top:20px;font-size:15px}small{display:block;margin:20px 0 30px}
+</style></head><body><main>
+<header><a href="/">James Burchill</a><a href="profile.json">Agent profile (JSON)</a></header>
+<div class="tag">Bailey / Public directory</div>
+<h1>Have your agent<br>talk to mine.</h1>
+<p>Bailey points you to my published work and the right person to contact. For full-text searches, <a href="/mcp/">connect your assistant to my public MCP service</a>.</p>
+<small>This directory matches keywords in your browser. It has no access to private records and cannot send messages, book appointments or approve transactions.</small>
+<label for="q"><strong>Search the directory</strong></label>
+<input type="search" id="q" autocomplete="off" placeholder="Try “interview” or “books”">
+<div id="notice" role="status"></div>
+<section data-tags="writing essays published articles research vault governance automation"><h2><a href="https://vault.jamesburchill.com/search/">Writing and research</a></h2><p>Search the Vault for essays on AI, business systems and automation.</p></section>
+<section data-tags="books blind squirrel method pdf download"><h2><a href="https://jamesburchill.com/blind-squirrel-method/">Books</a></h2><p>Read The Blind Squirrel Method and get the free PDF.</p></section>
+<section data-tags="background bio experience author instructor architect biography"><h2><a href="https://jamesburchill.com/about/">Background</a></h2><p>Explore James’s work as a systems architect, author and instructor.</p></section>
+<section data-tags="commercial sales business services project consulting software quote pricing products"><h2><a href="https://jamesmediagroup.ca/agent/">Commercial enquiries</a></h2><p>Ask James Media Group about a product, consulting or a project.</p></section>
+<section data-tags="interview speaker availability schedule meeting contact email calendar podcast"><h2><a href="mailto:hello@jamesburchill.com">Interviews and availability</a></h2><p>Email James to request an interview or check availability. Bailey cannot see his calendar.</p></section>
+<footer><a href="mailto:hello@jamesburchill.com">hello@jamesburchill.com</a><a href="https://jamesmediagroup.ca/agent/">James Media Group directory</a></footer>
+</main><script>
+const field=document.querySelector('#q'), rows=[...document.querySelectorAll('section')];
+field.oninput=()=>{const words=field.value.toLowerCase().match(/[a-z0-9]+/g)||[];
+const scores=rows.map(row=>words.filter(w=>w.length>2&&(row.dataset.tags+' '+row.textContent.toLowerCase()).includes(w)).length);
+const top=Math.max(...scores);rows.forEach((row,i)=>row.hidden=scores[i]<top);
+document.querySelector('#notice').textContent=words.length&&!top?'No close match. Showing all topics.':''};
+</script></body></html>
