@@ -272,3 +272,5 @@ platform caches.
 ## Public representative
 
 The /agent/ directory keeps its browser search and links to https://agent.jamesburchill.com/ for public enquiries. Keep agent/profile.json in sync with the live public profile. Withdraw the service link and restore the static profile before retiring the host.
+
+The public /.well-known/agent-card.json mirrors the agent host. Remove the website copy before disabling A2A.
