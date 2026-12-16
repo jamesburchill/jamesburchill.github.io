@@ -67,6 +67,22 @@
       "authentication": "None for public questions. Do not include private details.",
       "documentation": "https://agent.jamesburchill.com/",
       "instructions": "A2A-Version: 1.0, application/json, SendMessage, ROLE_USER, text/plain. Synchronous messages only."
+    },
+    {
+      "protocol": "Web enquiry",
+      "endpoint": "https://agent.jamesburchill.com/ask",
+      "method": "GET",
+      "authentication": "None for public questions. Do not include private details.",
+      "documentation": "https://agent.jamesburchill.com/",
+      "instructions": "Append ?q={URL-encoded question} for a live HTML reply. Public questions only. URLs may be logged."
+    },
+    {
+      "protocol": "Web enquiry",
+      "endpoint": "https://agent.jamesburchill.com/ask",
+      "method": "POST",
+      "authentication": "None for public questions. Do not include private details.",
+      "documentation": "https://agent.jamesburchill.com/",
+      "instructions": "Send one q field as application/x-www-form-urlencoded. Returns an HTML reply with a request ID."
     }
   ],
   "address": "https://agent.jamesburchill.com",

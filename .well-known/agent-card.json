@@ -1,7 +1,7 @@
 {
   "name": "Bailey Personal",
   "description": "James Burchill public enquiries. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0-rc.2",
   "supportedInterfaces": [
     {
       "url": "https://agent.jamesburchill.com/a2a",
