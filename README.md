@@ -268,3 +268,7 @@ technical instructions, canonical URLs and book download. Static checks confirm
 unchanged bodies, working local image paths and metadata/schema validity.
 GitHub Pages publication does not deploy the MCP service or refresh external
 platform caches.
+
+## Public representative
+
+The /agent/ directory keeps its browser search and links to https://agent.jamesburchill.com/ for public enquiries. Keep agent/profile.json in sync with the live public profile. Withdraw the service link and restore the static profile before retiring the host.

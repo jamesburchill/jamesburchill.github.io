@@ -1,20 +1,16 @@
 {
-  "name": "Bailey",
+  "name": "Bailey Personal",
   "represents": "James Burchill",
   "website": "https://jamesburchill.com",
-  "scope": "Public information and referrals only. No bookings, purchases, quotes or commitments.",
+  "scope": "Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "contact": "hello@jamesburchill.com",
-  "mcp": {
-    "url": "https://mcp.jamesburchill.com",
-    "guide": "https://jamesburchill.com/mcp/",
-    "transport": "streamable-http"
-  },
+  "description": "James Burchill public enquiries. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "topics": [
     {
       "title": "Writing and research",
       "description": "Search the Vault for essays on AI, business systems and automation.",
       "url": "https://vault.jamesburchill.com/search/",
-      "keywords": "writing essays published articles research vault governance automation"
+      "keywords": "writing essays published articles research vault governance"
     },
     {
       "title": "Books",
@@ -39,6 +35,45 @@
       "description": "Email James to request an interview or check availability. Bailey cannot see his calendar.",
       "url": "mailto:hello@jamesburchill.com",
       "keywords": "interview speaker availability schedule meeting contact email calendar podcast"
+    },
+    {
+      "title": "Vault search for automation",
+      "description": "Read the Vault article on automation and AI fatigue.",
+      "url": "https://vault.jamesburchill.com/content/2025/07/when-automation-becomes-noise-fighting-ai-fatigue-with-meaningful-tech/",
+      "keywords": "automation"
     }
-  ]
+  ],
+  "capabilities": [
+    "Writing and research",
+    "Books",
+    "Background",
+    "Commercial enquiries",
+    "Interviews and availability",
+    "Vault search for automation"
+  ],
+  "interfaces": [
+    {
+      "protocol": "HTTPS JSON",
+      "endpoint": "https://agent.jamesburchill.com/enquiries",
+      "method": "POST",
+      "authentication": "None for public questions. Do not include private details.",
+      "documentation": "https://agent.jamesburchill.com/",
+      "instructions": "Content-Type: application/json. Send {\"question\":\"...\"} (up to 2000 characters)."
+    },
+    {
+      "protocol": "A2A 1.0 JSON-RPC",
+      "endpoint": "https://agent.jamesburchill.com/a2a",
+      "method": "POST",
+      "authentication": "None for public questions. Do not include private details.",
+      "documentation": "https://agent.jamesburchill.com/",
+      "instructions": "A2A-Version: 1.0, application/json, SendMessage, ROLE_USER, text/plain. Synchronous messages only."
+    }
+  ],
+  "address": "https://agent.jamesburchill.com",
+  "proposedHostname": true,
+  "mcp": {
+    "url": "https://mcp.jamesburchill.com",
+    "guide": "https://jamesburchill.com/mcp/",
+    "transport": "streamable-http"
+  }
 }
