@@ -98,7 +98,7 @@ structured-data image remain `img/avatar.jpg`. Earlier artwork is preserved.
 ## Search discovery
 
 `robots.txt` permits crawling and points to `sitemap.xml`. The sitemap lists the
-homepage and the book landing page using their HTTPS canonical URLs. Add future
+homepage, book landing page, MCP guide and agent directory using their HTTPS canonical URLs. Add future
 public landing pages deliberately; omit redirects, duplicate `/index.html` URLs,
 and pages marked `noindex`. No `lastmod` dates are emitted without a verified
 significant modification date. Vault maintains its own sitemap.
@@ -271,6 +271,6 @@ platform caches.
 
 ## Public representative
 
-The /agent/ directory keeps its browser search and links to https://agent.jamesburchill.com/ for public enquiries. Keep agent/profile.json in sync with the live public profile. Withdraw the service link and restore the static profile before retiring the host.
+The /agent/ directory mirrors the permanent public question links in https://agent.jamesburchill.com/sitemap.xml. It keeps its browser search and links to https://agent.jamesburchill.com/ for public enquiries. Keep agent/profile.json in sync with the live public profile. Withdraw the service link and restore the static profile before retiring the host.
 
 The public /.well-known/agent-card.json mirrors the agent host. Remove the website copy before disabling A2A.
