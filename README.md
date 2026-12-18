@@ -1,8 +1,8 @@
 # James Burchill
 
-Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Start with The Programmable Business. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct commercial enquiries to James Media Group. Keep editorial links curated by hand. Never import a promotional feed.
+Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Lead with intelligent business systems for founders, the biography and Selected Experience. Present The Programmable Business as the current intellectual focus. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct project enquiries to https://jamesmediagroup.ca/services/#contact and keep personal correspondence separate. Keep editorial links curated by hand. Never import a promotional feed.
 
-The homepage, MCP pages and book use redesign.css. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
+The homepage, MCP pages and book use redesign.css and navigation.js. Refresh their 12-character SHA-256 query strings together on all four pages when edited. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
 
 ## Local preview
 

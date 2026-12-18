@@ -71,3 +71,30 @@
 .vault-actions .vault-email { position: relative; }
 
 .intro-grid>*,.container>*,.about-layout>*{min-width:0} body{overflow-wrap:anywhere} .site-nav{flex-wrap:wrap}
+
+/* Keep the professional introduction and experience in the existing editorial style. */
+.personal-home .intro-lede { color: var(--navy); max-width: 49ch; margin-bottom: 16px; }
+.intro-focus { color: var(--muted); margin-bottom: 28px; }
+#selected-experience { border-block: 1px solid var(--line); background: var(--neutral); }
+.experience-wave { display: block; width: min(100%, 410px); margin-top: 36px; color: var(--teal); }
+.menu-toggle { display: none; }
+@media (max-width: 1050px) {
+  .nav-wrap { gap: 12px; padding-block: 12px; min-height: 72px; }
+  .menu-toggle:not([hidden]) {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+    margin-left: auto; padding: 0 8px; background: transparent; color: var(--paper);
+    border: 0; font: 600 14px var(--sans); cursor: pointer;
+  }
+  .menu-toggle:focus-visible { outline: 2px solid var(--bright); }
+  .menu-toggle:not([hidden])::before { content: ""; width: 15px; height: 6px; border-block: 1px solid; margin-right: 8px; }
+  .menu-toggle:not([hidden])[aria-expanded="false"] + .site-nav { display: none; }
+  .menu-toggle:not([hidden]) ~ .nav-cta { margin-left: 0; }
+  .nav-wrap .site-nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 12px; max-width: none; padding-top: 8px; }
+  .nav-wrap .site-nav a { display: flex; align-items: center; justify-content: start; min-height: 44px; white-space: normal; font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .experience-wave { display: none; }
+  .intro-grid .actions .button { flex: 1 1 138px; gap: 8px; padding-inline: 10px; }
+}
+.personal-home .jmg-note { margin: 24px 0 0; }
+.intro-focus a { display: inline-block; }
