@@ -4,7 +4,7 @@
   "website": "https://jamesburchill.com",
   "scope": "Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "contact": "hello@jamesburchill.com",
-  "description": "James Burchill public enquiries. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
+  "description": "James Burchill builds intelligent business systems for founders whose businesses have outgrown the way they work. Ask about his experience, writing, teaching or speaking. James Media Group handles consulting and implementation. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "topics": [
     {
       "title": "Writing and research",
@@ -20,15 +20,15 @@
     },
     {
       "title": "Background",
-      "description": "James Burchill is a systems architect, entrepreneur, author and instructor exploring how people can express business decisions in ways that software can use.",
-      "url": "https://jamesburchill.com/about/",
+      "description": "James Burchill builds intelligent business systems for founders whose businesses have outgrown the way they work. He is Principal & Systems Architect at James Media Group and CTO of Tooljar. Over four decades he has founded companies, led engineering teams, written three bestselling books and taught more than 35,000 students worldwide. His current focus is The Programmable Business.",
+      "url": "https://jamesburchill.com/#about",
       "keywords": "background bio experience author instructor architect biography"
     },
     {
       "title": "Commercial enquiries",
-      "description": "Send selective commercial enquiries to info@jamesmediagroup.ca with the process and the outcome you want.",
-      "url": "https://jamesmediagroup.ca/services/",
-      "keywords": "commercial enquiries projects consulting"
+      "description": "Start with the James Media Group project enquiry. Describe your organization and role, the challenge and its impact, your desired outcome, timing and who decides on the investment. James personally reviews each enquiry and invites a conversation when there is a good fit. An enquiry does not book a meeting.",
+      "url": "https://jamesmediagroup.ca/services/#contact",
+      "keywords": "commercial project enquiry consultation meeting call booking quote hire"
     },
     {
       "title": "Interviews and availability",
@@ -44,7 +44,7 @@
     },
     {
       "title": "The Programmable Business",
-      "description": "James’s field guide explores how to express business promises, decisions and limits in software. It looks at how businesses can adapt while people keep control. Start with the manifesto and examples.",
+      "description": "The Programmable Business is James’s current intellectual focus. His field guide explores how to express business decisions and limits in software while people retain authority and accountability.",
       "url": "https://theprogrammablebusiness.com/",
       "keywords": "programmable business manifesto"
     },
@@ -68,9 +68,81 @@
     },
     {
       "title": "Existing service enquiries",
-      "description": "For an existing service, use its normal support channel or email info@jamesmediagroup.ca. Only JMG can confirm availability or terms. No purchase or source release is offered here.",
+      "description": "For help with an existing service, use your usual support channel or email info@jamesmediagroup.ca. James Media Group confirms service terms directly.",
       "url": "https://jamesmediagroup.ca/services/",
       "keywords": "existing service support"
+    },
+    {
+      "title": "Consulting and services",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Services include strategic technology consulting, systems architecture, custom software development and modernization, AI and MCP integration, and workflow automation.",
+      "url": "https://jamesmediagroup.ca/services/",
+      "keywords": "services consulting systems development jmg founder"
+    },
+    {
+      "title": "Strategic discovery and pricing",
+      "description": "Standard strategic discovery costs $9,750. James Media Group agrees on the scope and deliverables with you, examines the current process, compares options and provides written recommendations and a proposed architecture where appropriate. Implementation is priced separately. A well-defined brief can be scoped directly.",
+      "url": "https://jamesmediagroup.ca/services/strategic-technology-ai-consulting/#discovery",
+      "keywords": "strategic discovery price pricing cost fee investment budget"
+    },
+    {
+      "title": "Discovery options",
+      "description": "Do you mean strategic discovery for a business project or the free Agent Addressable checker for public discovery information?",
+      "url": "https://jamesmediagroup.ca/services/#engagement",
+      "keywords": "discovery options"
+    },
+    {
+      "title": "Technology consulting",
+      "description": "James Media Group helps founders decide what to change, where AI is useful, and whether to build, buy or adapt existing systems.",
+      "url": "https://jamesmediagroup.ca/services/strategic-technology-ai-consulting/",
+      "keywords": "technology strategy consulting advice"
+    },
+    {
+      "title": "Systems architecture",
+      "description": "James Media Group maps how information, decisions and approvals move across teams and systems, then designs the architecture, controls and handover.",
+      "url": "https://jamesmediagroup.ca/services/custom-software/",
+      "keywords": "systems architecture design integration"
+    },
+    {
+      "title": "Custom software and modernization",
+      "description": "James Media Group designs and builds custom software, connects applications and modernizes legacy systems. A clear brief can be scoped directly through the project enquiry.",
+      "url": "https://jamesmediagroup.ca/services/custom-software/",
+      "keywords": "custom software development modernization legacy applications"
+    },
+    {
+      "title": "Workflow automation",
+      "description": "James Media Group automates repetitive work and routes exceptions to people. For example, software can reconcile records across systems and flag discrepancies for review.",
+      "url": "https://jamesmediagroup.ca/services/agentic-workflow-automation/",
+      "keywords": "automation workflows processes automate"
+    },
+    {
+      "title": "AI and MCP integration",
+      "description": "James Media Group connects AI assistants to approved data and tools using the Model Context Protocol (MCP). People define permissions, review exceptions and retain control of consequential actions.",
+      "url": "https://jamesmediagroup.ca/services/mcp/",
+      "keywords": "ai mcp integration assistants"
+    },
+    {
+      "title": "Examples of work",
+      "description": "Explore four illustrative scenarios drawn from James Burchill’s experience. They show how to approach a business problem and describe intended benefits without claiming measured client results.",
+      "url": "https://jamesmediagroup.ca/services/#selected-work",
+      "keywords": "examples scenarios case studies portfolio"
+    },
+    {
+      "title": "How engagements work",
+      "description": "Discover, Design, Deliver. First identify the business problem and constraints. Then agree on the architecture, responsibilities and approvals. Finally, implement, test and hand over the work. James reviews project enquiries personally.",
+      "url": "https://jamesmediagroup.ca/services/#engagement",
+      "keywords": "engagement process delivery handover implementation"
+    },
+    {
+      "title": "Project scope and fees",
+      "description": "For a specific quote, send a James Media Group project enquiry with your brief, timing and budget. James reviews fit before inviting a conversation. Fees depend on scope. Standard strategic discovery is $9,750. Implementation is priced separately.",
+      "url": "https://jamesmediagroup.ca/services/#contact",
+      "keywords": "fees rates scope budget projects"
+    },
+    {
+      "title": "Personal correspondence",
+      "description": "For personal correspondence, email hello@jamesburchill.com. For consulting, use the James Media Group project enquiry so James can assess fit.",
+      "url": "mailto:hello@jamesburchill.com",
+      "keywords": "correspondence email availability contact"
     }
   ],
   "capabilities": [
@@ -84,7 +156,19 @@
     "Teaching",
     "Agent Addressable",
     "Agent Handshake",
-    "Existing service enquiries"
+    "Existing service enquiries",
+    "Consulting and services",
+    "Strategic discovery and pricing",
+    "Discovery options",
+    "Technology consulting",
+    "Systems architecture",
+    "Custom software and modernization",
+    "Workflow automation",
+    "AI and MCP integration",
+    "Examples of work",
+    "How engagements work",
+    "Project scope and fees",
+    "Personal correspondence"
   ],
   "interfaces": [
     {
