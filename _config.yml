@@ -1,3 +1,5 @@
 title: James Burchill
-description: Founder, Driftinel.com | Systems Architect & CTO | Bestselling Author
+description: Systems architect, entrepreneur, author and instructor exploring The Programmable Business
 url: "https://jamesburchill.com"
+include: [".well-known"]
+exclude: ["README.md"]

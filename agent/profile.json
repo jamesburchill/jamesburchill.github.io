@@ -20,15 +20,15 @@
     },
     {
       "title": "Background",
-      "description": "James Burchill is a systems architect, entrepreneur, author and instructor. He designs software and business systems, builds products at James Media Group and writes about the Programmable Business.",
+      "description": "James Burchill is a systems architect, entrepreneur, author and instructor exploring how people can express business decisions in ways that software can use.",
       "url": "https://jamesburchill.com/about/",
       "keywords": "background bio experience author instructor architect biography"
     },
     {
       "title": "Commercial enquiries",
-      "description": "For commercial work, start with James Media Group. Describe the process, the problem and the result you want. JMG offers a complimentary 45-minute business process review. Email info@jamesmediagroup.ca to discuss scope and fees.",
+      "description": "Send selective commercial enquiries to info@jamesmediagroup.ca with the process and the outcome you want.",
       "url": "https://jamesmediagroup.ca/services/",
-      "keywords": "commercial sales business services project consulting software quote pricing products"
+      "keywords": "commercial enquiries projects consulting"
     },
     {
       "title": "Interviews and availability",
@@ -53,6 +53,24 @@
       "description": "James is an author and instructor. For a current list of courses, topics or training options, email hello@jamesburchill.com. I cannot verify current enrolment or dates.",
       "url": "mailto:hello@jamesburchill.com",
       "keywords": "courses teaching training"
+    },
+    {
+      "title": "Agent Addressable",
+      "description": "The free checker reads public discovery information. It sends no live enquiry and cannot establish safety, trust or a live reply.",
+      "url": "https://agentaddressable.com/",
+      "keywords": "checker discovery addressable live replies"
+    },
+    {
+      "title": "Agent Handshake",
+      "description": "This proposal describes capabilities, delegated authority, evidence and escalation. Verify identity and permission independently before acting.",
+      "url": "https://agentaddressable.com/handshake/v0.1/",
+      "keywords": "handshake delegated authority"
+    },
+    {
+      "title": "Existing service enquiries",
+      "description": "For an existing service, use its normal support channel or email info@jamesmediagroup.ca. Only JMG can confirm availability or terms. No purchase or source release is offered here.",
+      "url": "https://jamesmediagroup.ca/services/",
+      "keywords": "existing service support"
     }
   ],
   "capabilities": [
@@ -63,7 +81,10 @@
     "Interviews and availability",
     "Vault search for automation",
     "The Programmable Business",
-    "Teaching"
+    "Teaching",
+    "Agent Addressable",
+    "Agent Handshake",
+    "Existing service enquiries"
   ],
   "interfaces": [
     {

@@ -17,7 +17,7 @@
 @media(max-width:760px){.site-header .brand img{width:48px;height:48px}}
 
 /* Canonical product artwork, retaining the original logo files. */
-.product-links img[src*="telemetrysentinel-logo"]{border-radius:5px}.product-links .bailey-mark{transform:scale(1.5)}
+.product-links .bailey-mark{transform:scale(1.5)}
 
 /* Balance the product family beneath the inset content of the JMG feature. */
 .product-links{width:calc(100% - 92px);margin-inline:auto}.product-links>a{justify-content:center;padding:14px 18px}.product-links>a:first-child{padding-left:18px}.product-links>a:last-child{padding-right:18px}.product-links>a>div{min-width:0}.product-links>a>span{margin-left:8px}
@@ -26,52 +26,6 @@
 
 /* Give the curiosity heading a full phrase on desktop; wrap naturally below. */
 @media(min-width:1051px){.about-layout{grid-template-columns:1.3fr 1fr;gap:60px}}
-
-/* RememberThis.Email feature */
-.rememberthis-feature {
-  background: #14283f;
-}
-.rememberthis-feature:hover {
-  background: #182e46;
-}
-.rememberthis-feature .rememberthis-wordmark {
-  color: #fff;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: clamp(23px, 7vw, 41px);
-  font-weight: 750;
-  letter-spacing: -.035em;
-}
-.rememberthis-wordmark span,
-.rememberthis-feature .text-link,
-.rememberthis-feature .jmg-wordmark {
-  color: #f5b942;
-}
-.rememberthis-art {
-  display: grid;
-  place-items: center;
-  min-height: 180px;
-  background: #203951;
-  border-radius: 14px;
-}
-.rememberthis-art img {
-  width: 128px;
-  height: 128px;
-}
-.jmg-note {
-  margin: 22px 0 0;
-  max-width: 68ch;
-  color: var(--muted);
-}
-@media (max-width: 760px) {
-  .rememberthis-art {
-    min-height: 126px;
-    margin-top: 8px;
-  }
-  .rememberthis-art img {
-    width: 96px;
-    height: 96px;
-  }
-}
 
 .programmable-feature img {
   width: min(100%, 290px);
@@ -115,3 +69,5 @@
 .vault-actions .text-link { gap: 10px; }
 .vault-actions .explore-vault::after { content: ""; position: absolute; inset: 0; }
 .vault-actions .vault-email { position: relative; }
+
+.intro-grid>*,.container>*,.about-layout>*{min-width:0} body{overflow-wrap:anywhere} .site-nav{flex-wrap:wrap}
