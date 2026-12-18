@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56"><rect x="1" y="1" width="54" height="54" rx="5" fill="#061525" stroke="#789b99"/><text x="28" y="36" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="-2" fill="#f7f5ef">JB</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="-500 -500 1000 1000" role="img" aria-labelledby="title">
+  <title id="title">James Burchill — JCB</title>
+  <!-- Unit 100. Ring radii 400 and 200. Each terminal centre is
+       two units from its adjacent dot or opposing round cap. -->
+  <g fill="none" stroke="#f7f5ef" stroke-width="100" stroke-linecap="round">
+    <path d="M-350 -193.649167310371 A400 400 0 1 1 -350 193.649167310371"/>
+    <path d="M0 -400V-200 M0 200V400 M200 0H400"/>
+    <path d="M100 -173.205080756888 A200 200 0 1 0 100 173.205080756888"/>
+  </g>
+  <g fill="#f7f5ef">
+    <circle cx="-400" cy="0" r="50"/>
+    <circle cx="0" cy="0" r="50"/>
+  </g>
+</svg>
