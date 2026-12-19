@@ -80,7 +80,7 @@
     },
     {
       "title": "Strategic discovery and pricing",
-      "description": "Standard strategic discovery costs $9,750. You receive written recommendations and a proposed architecture where appropriate. If we recommend a build, we include a fixed-price proposal with deliverables and deadlines. Implementation is priced separately and is optional. A clear brief can be scoped directly. The initial conversation is complimentary.",
+      "description": "Standard strategic discovery costs $9,750. You receive written recommendations and a proposed architecture where appropriate. If we recommend a build, we include a fixed-price proposal with scope, deliverables, milestones, deadlines and acceptance criteria. Implementation is priced separately and is optional. A clear brief can be scoped directly. The initial conversation is complimentary.",
       "url": "https://jamesmediagroup.ca/services/strategic-technology-ai-consulting/#discovery",
       "keywords": "strategic discovery price pricing cost fee investment budget"
     },
@@ -92,7 +92,7 @@
     },
     {
       "title": "Technology consulting",
-      "description": "James Media Group offers independent vendor assessments, technical due diligence, development oversight, infrastructure planning and project recovery. We help owners decide whether to build, buy or adapt software and where AI is worth the investment.",
+      "description": "Compare vendor proposals, assess an acquisition or get a troubled software project back on track. We also provide independent technical due diligence, infrastructure planning and development oversight.",
       "url": "https://jamesmediagroup.ca/services/strategic-technology-ai-consulting/",
       "keywords": "technology strategy consulting advice"
     },
@@ -104,19 +104,19 @@
     },
     {
       "title": "Custom software and modernization",
-      "description": "James Media Group builds custom software, modernizes legacy systems and helps firms turn expertise into subscription products. We can help test demand, launch and operate the platform. We generally quote a fixed project price instead of billing by the hour.",
+      "description": "James Media Group builds custom software and modernizes legacy systems. Launch a subscription product, modernize a platform or build an application around the way your team works. We generally quote a fixed price instead of billing by the hour.",
       "url": "https://jamesmediagroup.ca/services/custom-software/",
       "keywords": "custom software development modernization legacy applications"
     },
     {
       "title": "Workflow automation",
-      "description": "James Media Group automates repetitive work and routes exceptions to people. For example, software can reconcile records across systems and flag discrepancies for review.",
+      "description": "James Media Group automates routine tasks such as reconciling records and flagging exceptions. Reduce repetitive administration, connect handoffs and bring exceptions to the person who can resolve them.",
       "url": "https://jamesmediagroup.ca/services/agentic-workflow-automation/",
       "keywords": "automation workflows processes automate"
     },
     {
       "title": "AI and MCP integration",
-      "description": "James Media Group connects AI assistants to approved data and tools using the Model Context Protocol (MCP). People define permissions, review exceptions and retain control of consequential actions.",
+      "description": "Connect an AI assistant to approved records so people can find an answer, see its source and know when to ask for help. We use the Model Context Protocol (MCP) where appropriate and test permissions with your team.",
       "url": "https://jamesmediagroup.ca/services/mcp/",
       "keywords": "ai mcp integration assistants"
     },
@@ -128,13 +128,13 @@
     },
     {
       "title": "How engagements work",
-      "description": "Discover, Design, Deliver. We start with a complimentary discussion and an initial estimate. A clear brief can go straight to a fixed-price proposal. Where needed, standard strategic discovery costs $9,750. We agree on scope, deadlines, responsibilities and acceptance criteria before implementation.",
+      "description": "Discover, Design, Deliver. We start with a complimentary discussion and an initial estimate. A clear brief can be scoped directly. Where needed, standard strategic discovery costs $9,750. We agree on scope, deadlines, responsibilities and acceptance criteria before implementation.",
       "url": "https://jamesmediagroup.ca/services/#engagement",
       "keywords": "engagement process delivery handover implementation"
     },
     {
       "title": "Project scope and fees",
-      "description": "We generally quote a fixed price for custom work instead of billing by the hour. The contract defines the scope, deliverables and deadlines. We absorb overruns on agreed work. Scope changes need your written approval of cost and timing first. Hosting, support and third-party fees are agreed separately. Standard discovery is $9,750. Implementation is separate. Send James a brief for a project quote.",
+      "description": "We generally quote a fixed price for custom work instead of billing by the hour. The contract defines the scope, price, deliverables and deadlines. If we underestimate the effort required to deliver the agreed scope, we absorb the extra cost. If you request a scope change, we need your written approval of the cost and timing before doing the extra work. We agree separately on hosting, maintenance, ongoing support and third-party fees. Standard discovery is $9,750. Implementation is separate. Send James a brief for a project quote.",
       "url": "https://jamesmediagroup.ca/services/#contact",
       "keywords": "fees rates scope budget projects hourly fixed price billing changes overruns"
     },
