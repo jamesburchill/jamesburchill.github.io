@@ -1,6 +1,6 @@
 # James Burchill
 
-Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Lead with intelligent business systems for founders, the biography and Selected Experience. Present The Programmable Business as the current intellectual focus. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct project enquiries to https://jamesmediagroup.ca/services/#contact and keep personal correspondence separate. Keep editorial links curated by hand. Never import a promotional feed.
+Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Lead with entrepreneurship, product development, technology leadership and education. Working with me describes the complimentary discussion and fixed-price model. Keep detailed fees on the JMG site. Present The Programmable Business as the current intellectual focus. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct project enquiries to https://jamesmediagroup.ca/services/#contact and keep personal correspondence separate. Keep editorial links curated by hand. Never import a promotional feed.
 
 The homepage, MCP pages and book use redesign.css and navigation.js. Refresh their 12-character SHA-256 query strings together on all four pages when edited. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
 
@@ -52,4 +52,4 @@ The /agent/ directory mirrors the permanent public question links in https://age
 
 The directory links both copies of the profile and A2A card. The public /.well-known/agent-card.json mirrors the agent host. Remove the website copy before disabling A2A.
 
-The public directory links all eleven permanent questions. Keep the searchable summaries, social preview, prices where applicable and both JSON mirrors aligned with the deployed representative.
+Use the 000 representatives/commercial.py consistency check before publishing. JMG Business supplies shared commercial topics. The public directory links all eleven permanent questions. Keep the searchable summaries, social preview, prices where applicable and both JSON mirrors aligned with the deployed representative.

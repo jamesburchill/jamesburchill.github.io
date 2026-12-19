@@ -4,7 +4,7 @@
   "website": "https://jamesburchill.com",
   "scope": "Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "contact": "hello@jamesburchill.com",
-  "description": "James Burchill builds intelligent business systems for founders whose businesses have outgrown the way they work. Ask about his experience, writing, teaching or speaking. James Media Group handles consulting and implementation. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
+  "description": "James Burchill helps entrepreneurs launch products and build intelligent business systems. Ask about his experience, writing, teaching or speaking. James Media Group handles consulting and fixed-price projects. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "topics": [
     {
       "title": "Writing and research",
@@ -20,13 +20,13 @@
     },
     {
       "title": "Background",
-      "description": "James Burchill builds intelligent business systems for founders whose businesses have outgrown the way they work. He is Principal & Systems Architect at James Media Group and CTO of Tooljar. Over four decades he has founded companies, led engineering teams, written three bestselling books and taught more than 35,000 students worldwide. His current focus is The Programmable Business.",
+      "description": "James Burchill is Principal & Systems Architect at James Media Group and CTO of Tooljar. Over four decades he has founded and operated companies, led engineering teams and brought software products to market. He has written three bestselling books and taught more than 35,000 learners worldwide. His current focus is The Programmable Business.",
       "url": "https://jamesburchill.com/#about",
       "keywords": "background bio experience author instructor architect biography"
     },
     {
       "title": "Commercial enquiries",
-      "description": "Start with the James Media Group project enquiry. Describe your organization and role, the challenge and its impact, your desired outcome, timing and who decides on the investment. James personally reviews each enquiry and invites a conversation when there is a good fit. An enquiry does not book a meeting.",
+      "description": "Start with the James Media Group project enquiry. Include your role, goals, timing and who decides on the investment. James personally reviews enquiries and invites a complimentary conversation when there’s a fit. An enquiry does not book a meeting. We generally quote a fixed price for custom projects.",
       "url": "https://jamesmediagroup.ca/services/#contact",
       "keywords": "commercial project enquiry consultation meeting call booking quote hire"
     },
@@ -74,13 +74,13 @@
     },
     {
       "title": "Consulting and services",
-      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Services include strategic technology consulting, systems architecture, custom software development and modernization, AI and MCP integration, and workflow automation.",
+      "description": "We build intelligent business systems for founder-led companies. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We help launch commercial products and generally quote a fixed price for implementation.",
       "url": "https://jamesmediagroup.ca/services/",
       "keywords": "services consulting systems development jmg founder"
     },
     {
       "title": "Strategic discovery and pricing",
-      "description": "Standard strategic discovery costs $9,750. James Media Group agrees on the scope and deliverables with you, examines the current process, compares options and provides written recommendations and a proposed architecture where appropriate. Implementation is priced separately. A well-defined brief can be scoped directly.",
+      "description": "Standard strategic discovery costs $9,750. You receive written recommendations and a proposed architecture where appropriate. If we recommend a build, we include a fixed-price proposal with deliverables and deadlines. Implementation is priced separately and is optional. A clear brief can be scoped directly. The initial conversation is complimentary.",
       "url": "https://jamesmediagroup.ca/services/strategic-technology-ai-consulting/#discovery",
       "keywords": "strategic discovery price pricing cost fee investment budget"
     },
@@ -92,7 +92,7 @@
     },
     {
       "title": "Technology consulting",
-      "description": "James Media Group helps founders decide what to change, where AI is useful, and whether to build, buy or adapt existing systems.",
+      "description": "James Media Group offers independent vendor assessments, technical due diligence, development oversight, infrastructure planning and project recovery. We help owners decide whether to build, buy or adapt software and where AI is worth the investment.",
       "url": "https://jamesmediagroup.ca/services/strategic-technology-ai-consulting/",
       "keywords": "technology strategy consulting advice"
     },
@@ -104,7 +104,7 @@
     },
     {
       "title": "Custom software and modernization",
-      "description": "James Media Group designs and builds custom software, connects applications and modernizes legacy systems. A clear brief can be scoped directly through the project enquiry.",
+      "description": "James Media Group builds custom software, modernizes legacy systems and helps firms turn expertise into subscription products. We can help test demand, launch and operate the platform. We generally quote a fixed project price instead of billing by the hour.",
       "url": "https://jamesmediagroup.ca/services/custom-software/",
       "keywords": "custom software development modernization legacy applications"
     },
@@ -128,15 +128,15 @@
     },
     {
       "title": "How engagements work",
-      "description": "Discover, Design, Deliver. First identify the business problem and constraints. Then agree on the architecture, responsibilities and approvals. Finally, implement, test and hand over the work. James reviews project enquiries personally.",
+      "description": "Discover, Design, Deliver. We start with a complimentary discussion and an initial estimate. A clear brief can go straight to a fixed-price proposal. Where needed, standard strategic discovery costs $9,750. We agree on scope, deadlines, responsibilities and acceptance criteria before implementation.",
       "url": "https://jamesmediagroup.ca/services/#engagement",
       "keywords": "engagement process delivery handover implementation"
     },
     {
       "title": "Project scope and fees",
-      "description": "For a specific quote, send a James Media Group project enquiry with your brief, timing and budget. James reviews fit before inviting a conversation. Fees depend on scope. Standard strategic discovery is $9,750. Implementation is priced separately.",
+      "description": "We generally quote a fixed price for custom work instead of billing by the hour. The contract defines the scope, deliverables and deadlines. We absorb overruns on agreed work. Scope changes need your written approval of cost and timing first. Hosting, support and third-party fees are agreed separately. Standard discovery is $9,750. Implementation is separate. Send James a brief for a project quote.",
       "url": "https://jamesmediagroup.ca/services/#contact",
-      "keywords": "fees rates scope budget projects"
+      "keywords": "fees rates scope budget projects hourly fixed price billing changes overruns"
     },
     {
       "title": "Personal correspondence",
