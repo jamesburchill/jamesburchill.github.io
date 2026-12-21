@@ -15,6 +15,19 @@ python3 -m http.server 8767 --bind 127.0.0.1
 Open [the personal site](http://127.0.0.1:8767/).
 The site uses static HTML, CSS, and JavaScript without dependency installation.
 
+## Product referrals
+
+For a new product, copy `try/pocket/index.html` to `try/<product>/index.html`.
+Update the title, heading, disclosure, link text and full HTTPS destination.
+Escape query separators as `&amp;` in HTML. Keep the partner link ID and shared
+script. The link also works manually if JavaScript is unavailable.
+
+To support `?src=yt`, add `data-src-yt` to that same anchor with the full
+partner-generated YouTube URL. Use lowercase letters, digits and hyphens for
+source names. Missing or unknown sources use the default link. No incoming
+parameters are forwarded. Test both paths with external navigation intercepted
+before publishing. Disclose the partnership wherever the URL is shared.
+
 ## Publishing
 
 The book page is at `https://jamesburchill.com/blind-squirrel-method/`. The separate
