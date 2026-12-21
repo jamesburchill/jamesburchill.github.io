@@ -155,6 +155,84 @@
       "description": "If your enquiry is a fit, James invites you to a complimentary conversation. James emails you a personalized Strategic Conversation Summary at no charge. You can keep it and share it with your team. There’s no obligation to proceed. It covers your goals, the discussion, his preliminary observations and a recommended next step. James may suggest further clarification, Strategic Discovery, scoping implementation directly or stopping here.",
       "url": "https://jamesmediagroup.ca/services/#conversation-summary",
       "keywords": "preliminary call free report receive"
+    },
+    {
+      "title": "James Burchill at Tooljar",
+      "description": "James Burchill is Chief Technology Officer (CTO) at Tooljar. His responsibilities include technology strategy, software architecture, engineering oversight and the development of intelligent business systems. His work at Tooljar complements his research into The Programmable Business. I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf.",
+      "url": "https://jamesburchill.com/#about",
+      "keywords": "cto chief technology officer role responsibilities"
+    },
+    {
+      "title": "Tooljar enquiries",
+      "description": "I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf. For product information, pricing or support, contact Tooljar directly at https://tooljar.com/.",
+      "url": "https://tooljar.com/",
+      "keywords": "tooljar products pricing support contact"
+    },
+    {
+      "title": "About Tooljar",
+      "description": "Tooljar is a work management platform that connects teams with projects and tasks. James Burchill is its CTO. I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf. Visit https://tooljar.com/ for details.",
+      "url": "https://tooljar.com/",
+      "keywords": "tooljar platform"
+    },
+    {
+      "title": "Ask Bailey from another agent",
+      "description": "Yes. A compatible assistant can ask me one public question at a time. For example, ask it to open https://agent.jamesburchill.com/ask?q=Who%20do%20you%20represent%3F and report the answer. Developers can also use HTTPS JSON at /enquiries or A2A at /a2a. Leave out confidential information. I can answer questions and suggest a contact. I cannot book, buy or make commitments.",
+      "url": "https://agent.jamesburchill.com/.well-known/agent-card.json",
+      "keywords": "agent assistant a2a api connect communicate"
+    },
+    {
+      "title": "The Programmable Business Lab",
+      "description": "Bert, Ernie and Oscar are three simulated businesses in The Programmable Business Lab. James uses them to test how business rules, conventional software and different AI models affect decisions, including when to involve a person. Read the experiments and field notes at https://theprogrammablebusiness.com/#lab.",
+      "url": "https://theprogrammablebusiness.com/#lab",
+      "keywords": "bert ernie oscar lab pbl experiments"
+    },
+    {
+      "title": "Clarify a question",
+      "description": "I’m not sure which organization or service you mean. Please include the subject and what you want to know in one question.",
+      "url": "https://jamesburchill.com/agent/",
+      "keywords": "clarification subject"
+    },
+    {
+      "title": "Understanding Drift",
+      "description": "James has always been fascinated by how things change by inches. You make one perfectly reasonable exception. Then you make it again. One day someone asks why you do it that way, and you realize you can’t remember what the original rule was for. That growing distance between what we intended and what we actually do is what James calls Drift. What interests him is the moment we still have a choice. Do we change course, or has the original idea outlived its usefulness?",
+      "url": "https://becausedrifthappens.com/",
+      "keywords": "drift doctrine philosophy intent change inches"
+    },
+    {
+      "title": "Recognizing Drift",
+      "description": "James often asks when a reminder becomes useless. If you promised delivery on Friday and the last truck leaves on Wednesday, a Friday alert is perfectly accurate and two days too late. AI can help spot a changed shipping cutoff in an email. The part that fascinates James is deciding which change matters while someone can still do something about it.",
+      "url": "https://becausedrifthappens.com/",
+      "keywords": "drift analysis monitoring tracking recognition ai inference excel patterns"
+    },
+    {
+      "title": "Driftinel",
+      "description": "James wondered how a promise could slip away even when the original email was right there. Driftinel uses AI to identify commitments, conditions and changes in correspondence. You can trace each alert back to the original words. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/driftinel-public",
+      "url": "https://github.com/jamesburchill/driftinel-public",
+      "keywords": "driftinel github source"
+    },
+    {
+      "title": "RememberThis.Email",
+      "description": "James built this around a familiar problem. A message matters today, but the moment to act may be weeks away. RememberThis.Email interprets dates and requests in a message, then schedules reminders. Unclear dates can be flagged for clarification. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/rememberthis-email-public",
+      "url": "https://github.com/jamesburchill/rememberthis-email-public",
+      "keywords": "rememberthis github source"
+    },
+    {
+      "title": "Bookkeeper Bound",
+      "description": "For James, this is a different kind of Drift. A receipt says one thing and the number that finds its way into the books can say another. Bookkeeper Bound uses a vision model to read receipts and invoices. You check the amounts against the evidence before exporting approved expenses to Excel. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/bookkeeper-bound-public",
+      "url": "https://github.com/jamesburchill/bookkeeper-bound-public",
+      "keywords": "bookkeeper bound github source"
+    },
+    {
+      "title": "Open-source projects",
+      "description": "James built three tools around the little things that slip past us. Driftinel tracks commitments, RememberThis.Email schedules reminders and Bookkeeper Bound helps you check expenses against receipts. Driftinel — https://github.com/jamesburchill/driftinel-public RememberThis.Email — https://github.com/jamesburchill/rememberthis-email-public Bookkeeper Bound — https://github.com/jamesburchill/bookkeeper-bound-public",
+      "url": "https://jamesmediagroup.ca/#research",
+      "keywords": "open source products drift github code"
+    },
+    {
+      "title": "Existing product help",
+      "description": "For an existing service, use your usual support channel. For the self-hosted editions, start with the setup and troubleshooting instructions in the public repositories linked from https://jamesmediagroup.ca/#research.",
+      "url": "https://jamesmediagroup.ca/#research",
+      "keywords": "existing product support"
     }
   ],
   "capabilities": [
@@ -182,7 +260,20 @@
     "Project scope and fees",
     "Personal correspondence",
     "Strategic Conversation Summary",
-    "Initial conversation"
+    "Initial conversation",
+    "James Burchill at Tooljar",
+    "Tooljar enquiries",
+    "About Tooljar",
+    "Ask Bailey from another agent",
+    "The Programmable Business Lab",
+    "Clarify a question",
+    "Understanding Drift",
+    "Recognizing Drift",
+    "Driftinel",
+    "RememberThis.Email",
+    "Bookkeeper Bound",
+    "Open-source projects",
+    "Existing product help"
   ],
   "interfaces": [
     {
