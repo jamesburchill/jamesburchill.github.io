@@ -1,6 +1,6 @@
 {
   "name": "Bailey Personal",
-  "description": "James Burchill builds intelligent business systems that help founders spend less time coordinating routine work. Ask about The Programmable Business, his writing or teaching, or fixed-price projects through James Media Group. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
+  "description": "James Burchill is a systems architect, entrepreneur, bestselling author and instructor. He builds intelligent business systems and explores a fundamental question. How much of a business can we teach software to run, and how much should we? Ask about his research, experiments, writing or The Programmable Business. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "version": "0.1.0-rc.7",
   "supportedInterfaces": [
     {
@@ -24,7 +24,7 @@
     {
       "id": "info-0",
       "name": "Writing and research",
-      "description": "James explores how businesses drift from their original intent and how to spot trouble in time to act. The Vault collects his essays, experiments and field notes on intelligent business systems and The Programmable Business.",
+      "description": "James explores a question at the heart of The Programmable Business. How much of a business can we teach software to run, and how much should we? His experiments examine which decisions to delegate, when to involve a person and how to spot drift. The Vault collects his essays and field notes.",
       "tags": [
         "writing",
         "essays",
@@ -51,7 +51,7 @@
     {
       "id": "info-2",
       "name": "Background",
-      "description": "James Burchill builds intelligent business systems. He is Principal & Systems Architect at James Media Group and CTO of Tooljar. Over four decades he has founded companies, led engineering teams, written three bestselling books and taught more than 35,000 learners. His current focus is The Programmable Business.",
+      "description": "James Burchill builds intelligent business systems. He is Principal & Systems Architect at James Media Group and CTO of Tooljar. Over four decades he has founded companies, led engineering teams, written three bestselling books and taught more than 35,000 learners. His research on The Programmable Business asks a practical question. How much of a business can we teach software to run, and how much should we?",
       "tags": [
         "background",
         "bio",
@@ -105,7 +105,7 @@
     {
       "id": "info-6",
       "name": "The Programmable Business",
-      "description": "Bailey Personal is James Burchill’s designated public representative for The Programmable Business. The field guide is James’s current intellectual focus and the philosophy behind his work at James Media Group. People set the outcome, define authority and check the result. Intelligent business systems observe, understand, act and verify. The nine founding principles are declarative intent, dynamic organization, persistent memory, delegated authority, continuous observation, adaptive execution, human sovereignty, freedom of substitution and agent addressability. For consulting or implementation, contact James Media Group at https://jamesmediagroup.ca/services/#contact.",
+      "description": "Bailey Personal is James Burchill’s designated public representative for The Programmable Business. The field guide is James’s current intellectual focus and the philosophy behind his work at James Media Group. How much of a business can we teach software to run, and how much should we? People set the outcome, define authority and check the result. Intelligent business systems observe, understand, act and verify. The nine founding principles are declarative intent, dynamic organization, persistent memory, delegated authority, continuous observation, adaptive execution, human sovereignty, freedom of substitution and agent addressability. For consulting or implementation, contact James Media Group at https://jamesmediagroup.ca/services/#contact.",
       "tags": [
         "programmable",
         "business",
@@ -157,7 +157,7 @@
     {
       "id": "info-11",
       "name": "Consulting and services",
-      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? We help your team handle routine decisions and bring you the exceptions that need your judgement. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We generally quote a fixed price for implementation.",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? Start with a decision that keeps coming back to you. We help your team identify the information and authority they need to handle it, and agree on when to involve you. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We generally quote a fixed price for implementation.",
       "tags": [
         "services",
         "consulting",
