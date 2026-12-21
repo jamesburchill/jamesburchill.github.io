@@ -2,7 +2,7 @@
 
 Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Lead with entrepreneurship, product development, technology leadership and education. Working with me describes the complimentary discussion and fixed-price model. Keep detailed fees on the JMG site. Present The Programmable Business as the current intellectual focus. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct project enquiries to https://jamesmediagroup.ca/services/#contact and keep personal correspondence separate. Keep editorial links curated by hand. Never import a promotional feed.
 
-The homepage, MCP pages and book use redesign.css and navigation.js. Refresh their 12-character SHA-256 query strings together on all four pages when edited. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
+The homepage, MCP pages and book use redesign.css and navigation.js. Refresh their 12-character SHA-256 query strings together on all affected pages including the try catalogue template when edited. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
 
 ## Local preview
 
@@ -17,16 +17,18 @@ The site uses static HTML, CSS, and JavaScript without dependency installation.
 
 ## Product referrals
 
-For a new product, copy `try/pocket/index.html` to `try/<product>/index.html`.
-Update the title, heading, disclosure, link text and full HTTPS destination.
-Escape query separators as `&amp;` in HTML. Keep the partner link ID and shared
-script. The link also works manually if JavaScript is unavailable.
+Edit only `try/products.json` for products and sources. Copy the Pocket entry
+under a new lowercase slug. Use full HTTPS URLs with literal ampersands.
+For `?src=yt`, set the product’s `sources.yt` to its full partner-generated
+YouTube URL. Missing or unknown sources use the default link. Disclose
+the partnership wherever the URL is shared.
 
-To support `?src=yt`, add `data-src-yt` to that same anchor with the full
-partner-generated YouTube URL. Use lowercase letters, digits and hyphens for
-source names. Missing or unknown sources use the default link. No incoming
-parameters are forwarded. Test both paths with external navigation intercepted
-before publishing. Disclose the partnership wherever the URL is shared.
+Run `python3 try/build.py` from the root and include the generated catalogue
+and product HTML with the configuration. Preview at `/try/` and intercept
+outbound navigation when testing redirects. The manual link works without
+JavaScript. The generator never deletes old routes. Review old bookmarks
+separately when retiring a product. Keep the catalogue template’s header,
+footer and asset versions aligned with the other interior pages.
 
 ## Publishing
 
