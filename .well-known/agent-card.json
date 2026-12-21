@@ -1,6 +1,6 @@
 {
   "name": "Bailey Personal",
-  "description": "James Burchill builds intelligent business systems. His curiosity drives his experiments and writing on The Programmable Business. Ask about speaking or teaching, too. James Media Group handles consulting and fixed-price projects. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
+  "description": "James Burchill builds intelligent business systems that help founders spend less time coordinating routine work. Ask about The Programmable Business, his writing or teaching, or fixed-price projects through James Media Group. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "version": "0.1.0-rc.7",
   "supportedInterfaces": [
     {
@@ -157,14 +157,20 @@
     {
       "id": "info-11",
       "name": "Consulting and services",
-      "description": "We build intelligent business systems. We help founder-led companies spot problems early and decide who should act. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We generally quote a fixed price for implementation.",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? We help your team handle routine decisions and bring you the exceptions that need your judgement. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We generally quote a fixed price for implementation.",
       "tags": [
         "services",
         "consulting",
         "systems",
         "development",
         "jmg",
-        "founder"
+        "founder",
+        "owners",
+        "owner",
+        "dependency",
+        "bottleneck",
+        "approvals",
+        "outgrown"
       ]
     },
     {
@@ -235,7 +241,7 @@
     {
       "id": "info-17",
       "name": "Workflow automation",
-      "description": "James Media Group automates routine tasks such as reconciling records and flagging exceptions. Reduce repetitive administration, connect handoffs and bring exceptions to the person who can resolve them.",
+      "description": "James Media Group connects the tools your team uses and automates repetitive work. For example, a backup rep can handle a quote while the owner sees only discounts that exceed the rep’s authority. We can also coordinate AI agents and flag exceptions.",
       "tags": [
         "automation",
         "workflows",
