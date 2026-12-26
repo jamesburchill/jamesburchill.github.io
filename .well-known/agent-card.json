@@ -65,7 +65,7 @@
     {
       "id": "info-3",
       "name": "Commercial enquiries",
-      "description": "Start with the James Media Group project enquiry. Include your role, goals, timing and who decides on the investment. James personally reviews enquiries and invites a complimentary conversation when there’s a fit. James emails you a personalized Strategic Conversation Summary at no charge. You can keep it and share it with your team. There’s no obligation to proceed. An enquiry does not book a meeting. We generally quote a fixed price for custom projects.",
+      "description": "Start with the James Media Group project enquiry. Include your role, goals, timing and who decides on the investment. James personally reviews enquiries and offers a complimentary Clarity Call when there’s a fit. James emails you a personalized Clarity Brief at no charge. You can keep it and share it with your team. There’s no obligation to proceed. An enquiry does not book a meeting. We generally quote a fixed price for custom projects.",
       "tags": [
         "commercial",
         "project",
@@ -176,7 +176,7 @@
     {
       "id": "info-12",
       "name": "Strategic discovery and pricing",
-      "description": "Your initial conversation with James is complimentary and includes a free personalized Strategic Conversation Summary. If an investigation is warranted, Strategic Discovery is priced from $9,750. Larger or multi-site investigations may cost more depending on scope and complexity. Before you commit, James confirms the scope, deliverables, timeline and fixed fee with you. The price is fixed for that scope. You receive written recommendations and a proposed architecture where appropriate. If we recommend a build, we include a fixed-price proposal with scope, deliverables, milestones, deadlines and acceptance criteria. Implementation is priced separately and is optional. A clear brief can be scoped directly. You may implement the recommendations yourself or hire another company.",
+      "description": "The Clarity Blueprint is JMG’s paid strategic discovery service, from $9,750. Larger or multi-site investigations may cost more depending on complexity. Before you commit, James confirms the scope, deliverables, timing and fixed fee. Your initial conversation with James (the Clarity Call) is complimentary and includes a free Clarity Brief. Your Business Action Plan sets out what to change first, what to keep and where to invest next. It includes written recommendations and, where appropriate, a proposed systems architecture. If we recommend a build, your Implementation Roadmap includes a fixed-price proposal with scope, deliverables, milestones, deadlines and acceptance criteria. Implementation is priced separately and is optional. A clear brief can be scoped directly. You may implement the recommendations yourself or hire another company.",
       "tags": [
         "strategic",
         "discovery",
@@ -185,13 +185,19 @@
         "cost",
         "fee",
         "investment",
-        "budget"
+        "budget",
+        "clarity",
+        "blueprint",
+        "business",
+        "action",
+        "plan",
+        "roadmap"
       ]
     },
     {
       "id": "info-13",
       "name": "Discovery options",
-      "description": "Do you mean the free Agent Addressable checker for public discovery information or a business project? For projects, the initial conversation and Strategic Conversation Summary are complimentary. Strategic Discovery is a separate paid investigation when warranted.",
+      "description": "Do you mean the free Agent Addressable checker for public discovery information or a business project? For projects, the Clarity Call and Clarity Brief are complimentary. The Clarity Blueprint (strategic discovery) is a separate paid investigation when warranted.",
       "tags": [
         "discovery",
         "options"
@@ -285,7 +291,7 @@
     {
       "id": "info-20",
       "name": "How engagements work",
-      "description": "Discover, Design, Deliver. Your initial conversation with James is complimentary and includes a free personalized Strategic Conversation Summary. If an investigation is warranted, Strategic Discovery is priced from $9,750. Larger or multi-site investigations may cost more depending on scope and complexity. Before you commit, James confirms the scope, deliverables, timeline and fixed fee with you. The price is fixed for that scope. A clear implementation brief can go straight to a quote without paid discovery. Implementation is priced separately and is optional. You may implement the recommendations yourself or hire another company. We agree on responsibilities, deadlines and acceptance criteria before implementation.",
+      "description": "Discover, Design, Deliver. The Clarity Blueprint is JMG’s paid strategic discovery service, from $9,750. Larger or multi-site investigations may cost more depending on complexity. Before you commit, James confirms the scope, deliverables, timing and fixed fee. Your initial conversation with James (the Clarity Call) is complimentary and includes a free Clarity Brief. A clear implementation brief can go straight to a quote without paid discovery. Implementation is priced separately and is optional. You may implement the recommendations yourself or hire another company. We agree on responsibilities, deadlines and acceptance criteria before implementation.",
       "tags": [
         "engagement",
         "process",
@@ -297,7 +303,7 @@
     {
       "id": "info-21",
       "name": "Project scope and fees",
-      "description": "We generally quote a fixed price for custom work instead of billing by the hour. The contract defines the scope, price, deliverables and deadlines. If we underestimate the effort required to deliver the agreed scope, we absorb the extra cost. If you request a scope change, we need your written approval of the cost and timing before doing the extra work. We agree separately on hosting, maintenance, ongoing support and third-party fees. Your initial conversation with James is complimentary and includes a free personalized Strategic Conversation Summary. If an investigation is warranted, Strategic Discovery is priced from $9,750. Larger or multi-site investigations may cost more depending on scope and complexity. Before you commit, James confirms the scope, deliverables, timeline and fixed fee with you. The price is fixed for that scope. Implementation is priced separately and is optional. Send James a brief for a project quote.",
+      "description": "We generally quote a fixed price for custom work instead of billing by the hour. The contract defines the scope, price, deliverables and deadlines. If we underestimate the effort required to deliver the agreed scope, we absorb the extra cost. If you request a scope change, we need your written approval of the cost and timing before doing the extra work. We agree separately on hosting, maintenance, ongoing support and third-party fees. The Clarity Blueprint is JMG’s paid strategic discovery service, from $9,750. Larger or multi-site investigations may cost more depending on complexity. Before you commit, James confirms the scope, deliverables, timing and fixed fee. Your initial conversation with James (the Clarity Call) is complimentary and includes a free Clarity Brief. Implementation is priced separately and is optional. Send James a brief for a project quote.",
       "tags": [
         "fees",
         "rates",
@@ -325,8 +331,8 @@
     },
     {
       "id": "info-23",
-      "name": "Strategic Conversation Summary",
-      "description": "After your complimentary preliminary conversation, James emails you a personalized Strategic Conversation Summary at no charge. You can keep it and share it with your team. There’s no obligation to proceed. The summary records your business context, objectives, main topics, desired outcomes, James’s preliminary observations and his recommended next step. It may highlight challenges, opportunities and open questions. James may suggest further clarification, Strategic Discovery, scoping implementation directly or stopping here. The summary may outline a proposed discovery engagement, including scope, deliverables, timing and an indicative investment subject to scope confirmation. The summary is neither a technical investigation nor a binding quote. The paid Strategic Discovery Report follows a structured investigation. It evaluates evidence and alternatives, gives professional recommendations and, where appropriate, includes a proposed systems architecture and implementation roadmap.",
+      "name": "Clarity Brief",
+      "description": "After your complimentary Clarity Call, James emails you a personalized Clarity Brief at no charge. You can keep it and share it with your team. There’s no obligation to proceed. The summary records your business context, objectives, main topics, desired outcomes, James’s preliminary observations and his recommended next step. It may highlight challenges, opportunities and open questions. James may recommend a direct quote, further clarification, The Clarity Blueprint or stopping here. The summary may outline a proposed discovery engagement, including scope, deliverables, timing and an indicative investment subject to scope confirmation. The summary is neither a technical investigation nor a binding quote. The Clarity Blueprint is a separate paid investigation. Its Business Action Plan weighs evidence and alternatives and recommends what to change first. It can include a proposed architecture and an implementation roadmap.",
       "tags": [
         "summary",
         "follow",
@@ -337,13 +343,15 @@
         "report",
         "obligation",
         "keep",
-        "share"
+        "share",
+        "clarity",
+        "brief"
       ]
     },
     {
       "id": "info-24",
       "name": "Initial conversation",
-      "description": "If your enquiry is a fit, James invites you to a complimentary conversation. James emails you a personalized Strategic Conversation Summary at no charge. You can keep it and share it with your team. There’s no obligation to proceed. It covers your goals, the discussion, his preliminary observations and a recommended next step. James may suggest further clarification, Strategic Discovery, scoping implementation directly or stopping here.",
+      "description": "If your enquiry is a fit, James invites you to a complimentary Clarity Call. James emails you a personalized Clarity Brief at no charge. You can keep it and share it with your team. There’s no obligation to proceed. It covers your goals, the discussion, his preliminary observations and a recommended next step. James may recommend a direct quote, further clarification, The Clarity Blueprint or stopping here.",
       "tags": [
         "preliminary",
         "call",
