@@ -157,7 +157,7 @@
     {
       "id": "info-11",
       "name": "Consulting and services",
-      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? Start with a decision that keeps coming back to you. We help your team identify the information and authority they need to handle it, and agree on when to involve you. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We generally quote a fixed price for implementation.",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? Start with a decision that keeps coming back to you. We help your team identify the information and authority they need to handle it, and agree on when to involve you. We offer technology consulting, systems architecture, custom software, AI integration, workflow automation and documentation. JMG Studio produces practical lessons, JMG Press organizes them into training libraries and JMG Drift is a pilot for spotting outdated instructions. We generally quote a fixed price for implementation.",
       "tags": [
         "services",
         "consulting",
@@ -362,6 +362,43 @@
     },
     {
       "id": "info-25",
+      "name": "JMG Studio and JMG Press",
+      "description": "James Media Group provides managed documentation and training services. JMG Studio turns a process into illustrated guides, narrated videos, captions and practice exercises. JMG Press organizes new or existing lessons into searchable libraries and printable manuals. You can commission either service without buying a software subscription. Tell JMG who needs help and where they get stuck. With a clear brief, JMG can quote a fixed price directly.",
+      "tags": [
+        "jmg",
+        "studio",
+        "press",
+        "knowledge",
+        "systems",
+        "training",
+        "documentation",
+        "production",
+        "video",
+        "tutorials",
+        "publishing",
+        "guides",
+        "manuals"
+      ]
+    },
+    {
+      "id": "info-26",
+      "name": "JMG Drift",
+      "description": "JMG Drift is a managed documentation review available for selected pilot projects. James Media Group compares software changes with existing instructions and recommends what to revise, add or leave alone. It does not promise automatic updates after every release. Review frequency, revisions and ongoing fees are agreed separately. JMG can also produce and organize the revised lessons through Studio and Press.",
+      "tags": [
+        "jmg",
+        "drift",
+        "documentation",
+        "maintenance",
+        "pilot",
+        "changes",
+        "releases",
+        "outdated",
+        "guides",
+        "review"
+      ]
+    },
+    {
+      "id": "info-27",
       "name": "James Burchill at Tooljar",
       "description": "James Burchill is Chief Technology Officer (CTO) at Tooljar. His responsibilities include technology strategy, software architecture, engineering oversight and the development of intelligent business systems. His work at Tooljar complements his research into The Programmable Business. I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf.",
       "tags": [
@@ -374,7 +411,7 @@
       ]
     },
     {
-      "id": "info-26",
+      "id": "info-28",
       "name": "Tooljar enquiries",
       "description": "I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf. For product information, pricing or support, contact Tooljar directly at https://tooljar.com/.",
       "tags": [
@@ -386,7 +423,7 @@
       ]
     },
     {
-      "id": "info-27",
+      "id": "info-29",
       "name": "About Tooljar",
       "description": "Tooljar is a work management platform that connects teams with projects and tasks. James Burchill is its CTO. I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf. Visit https://tooljar.com/ for details.",
       "tags": [
@@ -395,7 +432,7 @@
       ]
     },
     {
-      "id": "info-28",
+      "id": "info-30",
       "name": "Ask Bailey from another agent",
       "description": "Yes. A compatible assistant can ask me one public question at a time. For example, ask it to open https://agent.jamesburchill.com/ask?q=Who%20do%20you%20represent%3F and report the answer. Developers can also use HTTPS JSON at /enquiries or A2A at /a2a. Leave out confidential information. I can answer questions and suggest a contact. I cannot book, buy or make commitments.",
       "tags": [
@@ -408,7 +445,7 @@
       ]
     },
     {
-      "id": "info-29",
+      "id": "info-31",
       "name": "The Programmable Business Lab",
       "description": "Bert, Ernie and Oscar are three simulated businesses in The Programmable Business Lab. James uses them to test how business rules, conventional software and different AI models affect decisions, including when to involve a person. Read the experiments and field notes at https://theprogrammablebusiness.com/#lab.",
       "tags": [
@@ -421,7 +458,7 @@
       ]
     },
     {
-      "id": "info-30",
+      "id": "info-32",
       "name": "Clarify a question",
       "description": "I’m not sure which organization or service you mean. Please include the subject and what you want to know in one question.",
       "tags": [
@@ -430,7 +467,7 @@
       ]
     },
     {
-      "id": "info-31",
+      "id": "info-33",
       "name": "Understanding Drift",
       "description": "James has always been fascinated by how things change by inches. You make one perfectly reasonable exception. Then you make it again. One day someone asks why you do it that way, and you realize you can’t remember what the original rule was for. That growing distance between what we intended and what we actually do is what James calls Drift. What interests him is the moment we still have a choice. Do we change course, or has the original idea outlived its usefulness?",
       "tags": [
@@ -443,7 +480,7 @@
       ]
     },
     {
-      "id": "info-32",
+      "id": "info-34",
       "name": "Recognizing Drift",
       "description": "James often asks when a reminder becomes useless. If you promised delivery on Friday and the last truck leaves on Wednesday, a Friday alert is perfectly accurate and two days too late. AI can help spot a changed shipping cutoff in an email. The part that fascinates James is deciding which change matters while someone can still do something about it.",
       "tags": [
@@ -459,9 +496,9 @@
       ]
     },
     {
-      "id": "info-33",
+      "id": "info-35",
       "name": "Driftinel",
-      "description": "James wondered how a promise could slip away even when the original email was right there. Driftinel uses AI to identify commitments, conditions and changes in correspondence. You can trace each alert back to the original words. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/driftinel-public",
+      "description": "James wondered how a promise could slip away even when the original email was right there. Driftinel uses AI to identify commitments, conditions and changes in correspondence. You can trace each alert back to the original words. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/driftinel-public JMG Drift is a separate service that reviews software documentation.",
       "tags": [
         "driftinel",
         "github",
@@ -469,7 +506,7 @@
       ]
     },
     {
-      "id": "info-34",
+      "id": "info-36",
       "name": "RememberThis.Email",
       "description": "James built this around a familiar problem. A message matters today, but the moment to act may be weeks away. RememberThis.Email interprets dates and requests in a message, then schedules reminders. Unclear dates can be flagged for clarification. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/rememberthis-email-public",
       "tags": [
@@ -479,7 +516,7 @@
       ]
     },
     {
-      "id": "info-35",
+      "id": "info-37",
       "name": "Bookkeeper Bound",
       "description": "For James, this is a different kind of Drift. A receipt says one thing and the number that finds its way into the books can say another. Bookkeeper Bound uses a vision model to read receipts and invoices. You check the amounts against the evidence before exporting approved expenses to Excel. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/bookkeeper-bound-public",
       "tags": [
@@ -490,7 +527,7 @@
       ]
     },
     {
-      "id": "info-36",
+      "id": "info-38",
       "name": "Open-source projects",
       "description": "James built three tools around the little things that slip past us. Driftinel tracks commitments, RememberThis.Email schedules reminders and Bookkeeper Bound helps you check expenses against receipts. Driftinel — https://github.com/jamesburchill/driftinel-public RememberThis.Email — https://github.com/jamesburchill/rememberthis-email-public Bookkeeper Bound — https://github.com/jamesburchill/bookkeeper-bound-public",
       "tags": [
@@ -503,7 +540,7 @@
       ]
     },
     {
-      "id": "info-37",
+      "id": "info-39",
       "name": "Existing product help",
       "description": "For an existing service, use your usual support channel. For the self-hosted editions, start with the setup and troubleshooting instructions in the public repositories linked from https://jamesmediagroup.ca/#research.",
       "tags": [

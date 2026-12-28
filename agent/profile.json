@@ -74,7 +74,7 @@
     },
     {
       "title": "Consulting and services",
-      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? Start with a decision that keeps coming back to you. We help your team identify the information and authority they need to handle it, and agree on when to involve you. We offer technology consulting, systems architecture, custom software, AI integration and workflow automation. We generally quote a fixed price for implementation.",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. Has your business outgrown the way you run it? Start with a decision that keeps coming back to you. We help your team identify the information and authority they need to handle it, and agree on when to involve you. We offer technology consulting, systems architecture, custom software, AI integration, workflow automation and documentation. JMG Studio produces practical lessons, JMG Press organizes them into training libraries and JMG Drift is a pilot for spotting outdated instructions. We generally quote a fixed price for implementation.",
       "url": "https://jamesmediagroup.ca/services/",
       "keywords": "services consulting systems development jmg founder owners owner dependency bottleneck approvals outgrown"
     },
@@ -157,6 +157,18 @@
       "keywords": "preliminary call free report receive"
     },
     {
+      "title": "JMG Studio and JMG Press",
+      "description": "James Media Group provides managed documentation and training services. JMG Studio turns a process into illustrated guides, narrated videos, captions and practice exercises. JMG Press organizes new or existing lessons into searchable libraries and printable manuals. You can commission either service without buying a software subscription. Tell JMG who needs help and where they get stuck. With a clear brief, JMG can quote a fixed price directly.",
+      "url": "https://jamesmediagroup.ca/services/knowledge-systems/",
+      "keywords": "jmg studio press knowledge systems training documentation production video tutorials publishing guides manuals"
+    },
+    {
+      "title": "JMG Drift",
+      "description": "JMG Drift is a managed documentation review available for selected pilot projects. James Media Group compares software changes with existing instructions and recommends what to revise, add or leave alone. It does not promise automatic updates after every release. Review frequency, revisions and ongoing fees are agreed separately. JMG can also produce and organize the revised lessons through Studio and Press.",
+      "url": "https://jamesmediagroup.ca/services/knowledge-systems/#drift",
+      "keywords": "jmg drift documentation maintenance pilot changes releases outdated guides review"
+    },
+    {
       "title": "James Burchill at Tooljar",
       "description": "James Burchill is Chief Technology Officer (CTO) at Tooljar. His responsibilities include technology strategy, software architecture, engineering oversight and the development of intelligent business systems. His work at Tooljar complements his research into The Programmable Business. I represent James Burchill. I cannot speak for Tooljar or make commitments on its behalf.",
       "url": "https://jamesburchill.com/#about",
@@ -206,7 +218,7 @@
     },
     {
       "title": "Driftinel",
-      "description": "James wondered how a promise could slip away even when the original email was right there. Driftinel uses AI to identify commitments, conditions and changes in correspondence. You can trace each alert back to the original words. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/driftinel-public",
+      "description": "James wondered how a promise could slip away even when the original email was right there. Driftinel uses AI to identify commitments, conditions and changes in correspondence. You can trace each alert back to the original words. Self-hosted, open-source code and setup instructions are at https://github.com/jamesburchill/driftinel-public JMG Drift is a separate service that reviews software documentation.",
       "url": "https://github.com/jamesburchill/driftinel-public",
       "keywords": "driftinel github source"
     },
@@ -261,6 +273,8 @@
     "Personal correspondence",
     "Clarity Brief",
     "Initial conversation",
+    "JMG Studio and JMG Press",
+    "JMG Drift",
     "James Burchill at Tooljar",
     "Tooljar enquiries",
     "About Tooljar",
