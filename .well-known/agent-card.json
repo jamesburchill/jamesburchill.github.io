@@ -65,7 +65,7 @@
     {
       "id": "info-3",
       "name": "Commercial enquiries",
-      "description": "Use the James Media Group project enquiry to describe the decision, its impact, your role, timing and who approves the investment. James personally reviews each enquiry. If there is a fit, he invites you to a complimentary initial conversation (Clarity Call). James emails you a personalized Clarity Brief at no charge. You can keep it and share it with your team. There’s no obligation to proceed. An enquiry does not book a meeting.",
+      "description": "We take on a limited number of engagements where our experience can make a meaningful difference. Use the James Media Group project enquiry to describe the decision, its impact, your role, timing and who approves the investment. James personally reviews each enquiry. If there is a fit, he invites you to a complimentary initial conversation (Clarity Call). James emails you a personalized Clarity Brief at no charge. You can keep it and share it with your team. There’s no obligation to proceed. An enquiry does not book a meeting.",
       "tags": [
         "commercial",
         "project",
@@ -240,7 +240,7 @@
     {
       "id": "info-16",
       "name": "Custom software and modernization",
-      "description": "James Media Group builds custom software and modernizes legacy systems. Launch a subscription product, modernize a platform or build an application around the way your team works. We generally quote a fixed price instead of billing by the hour.",
+      "description": "James Media Group builds custom software and modernizes legacy systems. We take on selected software projects with a clear business case, a defined outcome and a plan for who will maintain the software after launch. We generally quote a fixed price instead of billing by the hour.",
       "tags": [
         "custom",
         "software",
@@ -548,7 +548,7 @@
     {
       "id": "info-39",
       "name": "Existing product help",
-      "description": "For an existing service, use your usual support channel. For the self-hosted editions, start with the setup and troubleshooting instructions in the public repositories linked from https://jamesmediagroup.ca/#research.",
+      "description": "For an existing service, use your usual support channel or email info@jamesmediagroup.ca. For self-hosted software, follow the setup and troubleshooting instructions in the repositories listed at https://vault.jamesburchill.com/projects/#open-source",
       "tags": [
         "existing",
         "product",
