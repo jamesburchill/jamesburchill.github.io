@@ -1,10 +1,12 @@
 # James Burchill
 
-Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Lead with entrepreneurship, product development, technology leadership and education. Lead with email updates and curated Vault writing. Keep the project referral short and preserve the inert publisher slots. Keep detailed fees on the JMG site. Present The Programmable Business as the current intellectual focus. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct project enquiries to https://jamesmediagroup.ca/services/#contact and keep personal correspondence separate. Keep editorial links curated by hand. Never import a promotional feed.
+Personal site for James Burchill, systems architect, entrepreneur, author and instructor. Lead with entrepreneurship, product development, technology leadership and education. Lead with email updates and recent Vault writing. Keep the project referral short and preserve the inert publisher slots. Keep detailed fees on the JMG site. Present The Programmable Business as the current intellectual focus. Preserve the biography, Vault links, book, MCP instructions, games and personal projects. Direct project enquiries to https://jamesmediagroup.ca/services/#contact and keep personal correspondence separate. Keep other editorial links curated by hand. Never import a promotional feed.
 
 The homepage, MCP pages and book use redesign.css and navigation.js. Refresh their 12-character SHA-256 query strings together on all affected pages including the try catalogue template when edited. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
 
 Links to other web hosts, including subdomains and partner redirects, open in a new tab. Keep local pages, fragments and email links in place. Preserve referral disclosures and tracking URLs.
+
+The homepage uses `recent-writing.js` to display the first three distinct articles in [The Vault’s RSS feed](https://vault.jamesburchill.com/feeds/rss.xml), newest first. Keep three working links in the Recent writing section of `index.html` as a fallback when JavaScript is disabled, the feed fails or fewer than three valid articles are available. Refresh the script’s 12-character SHA-256 query string when editing it.
 
 ## Local preview
 
