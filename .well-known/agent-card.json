@@ -24,7 +24,7 @@
     {
       "id": "info-0",
       "name": "Writing and research",
-      "description": "James publishes essays and field notes at https://vault.jamesburchill.com/. Follow by email at https://subscribe.jamesburchill.com/. Explore experiments on the Workbench at https://vault.jamesburchill.com/projects/ or see how Bert, Ernie and Oscar make decisions at https://theprogrammablebusiness.com/#lab. Find books at https://vault.jamesburchill.com/books-resources/ and sign in to your training library at https://jamestraining.com/library/.",
+      "description": "James publishes essays and field notes at https://vault.jamesburchill.com/. Follow by email at https://subscribe.jamesburchill.com/. Explore experiments on the Workbench at https://vault.jamesburchill.com/projects/ or see how Bert, Ernie and Oscar make decisions at https://theprogrammablebusiness.com/. Find books at https://vault.jamesburchill.com/books-resources/ and sign in to your training library at https://jamestraining.com/library/.",
       "tags": [
         "writing",
         "essays",
@@ -38,7 +38,7 @@
     {
       "id": "info-1",
       "name": "Books",
-      "description": "Read The Blind Squirrel Method and download the free PDF from the book page.",
+      "description": "Browse the full collection at https://vault.jamesburchill.com/books-resources/ Read The Blind Squirrel Method and download the free PDF from the book page.",
       "tags": [
         "books",
         "blind",
@@ -105,7 +105,7 @@
     {
       "id": "info-6",
       "name": "The Programmable Business",
-      "description": "Bailey Personal is James Burchill’s designated public representative for The Programmable Business. This is James's flagship research project and current intellectual focus. How much of a business can we teach software to run, and how much should we? People set the outcome, define authority and check the result. Intelligent business systems observe, understand, act and verify. The nine founding principles are declarative intent, dynamic organization, persistent memory, delegated authority, continuous observation, adaptive execution, human sovereignty, freedom of substitution and agent addressability. Explore James’s experiments with three simulated businesses in The Programmable Business Lab at https://theprogrammablebusiness.com/#lab. For consulting or implementation, contact James Media Group at https://jamesmediagroup.ca/services/#contact.",
+      "description": "Bailey Personal is James Burchill’s designated public representative for The Programmable Business. This is James's flagship research project and current intellectual focus. How much of a business can we teach software to run, and how much should we? People set the outcome, define authority and check the result. Intelligent business systems observe, understand, act and verify. The nine founding principles are declarative intent, dynamic organization, persistent memory, delegated authority, continuous observation, adaptive execution, human sovereignty, freedom of substitution and agent addressability. Explore James’s experiments with three simulated businesses in The Programmable Business Lab at https://theprogrammablebusiness.com/. For consulting or implementation, contact James Media Group at https://jamesmediagroup.ca/services/#contact.",
       "tags": [
         "programmable",
         "business",
@@ -115,7 +115,7 @@
     {
       "id": "info-7",
       "name": "Teaching",
-      "description": "James is an author and instructor. For a current list of courses, topics or training options, email hello@jamesburchill.com. I cannot verify current enrolment or dates.",
+      "description": "Explore books, free guides and forthcoming self-paced learning in Books & Resources. For The One-Person Software Company, visit https://1personsoftwarecompany.com/ Existing students can sign in at https://jamestraining.com/library/ For a specific teaching enquiry, email hello@jamesburchill.com.",
       "tags": [
         "courses",
         "teaching",
@@ -453,7 +453,7 @@
     {
       "id": "info-31",
       "name": "The Programmable Business Lab",
-      "description": "Bert, Ernie and Oscar are three simulated businesses in The Programmable Business Lab. James uses them to test how business rules, conventional software and different AI models affect decisions, including when to involve a person. Read the experiments and field notes at https://theprogrammablebusiness.com/#lab.",
+      "description": "Bert, Ernie and Oscar are three simulated businesses in The Programmable Business Lab. James uses them to test how business rules, conventional software and different AI models affect decisions, including when to involve a person. Read the experiments and field notes at https://theprogrammablebusiness.com/.",
       "tags": [
         "bert",
         "ernie",
