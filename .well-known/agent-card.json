@@ -1,6 +1,6 @@
 {
   "name": "Bailey Personal",
-  "description": "I'm here to help you find James Burchill's writing, books, teaching and experiments. James is a CTO, entrepreneur and author who builds intelligent business systems. Follow his writing at https://subscribe.jamesburchill.com/ or explore https://vault.jamesburchill.com/projects/. For project enquiries, visit https://jamesmediagroup.ca/services/#contact. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
+  "description": "James Burchill is an entrepreneur, best-selling author, instructor, software engineer and CTO. He builds intelligent business systems and writes about what he learns as he explores ideas. I can help you find his writing, books, teaching and projects. Follow his writing at https://subscribe.jamesburchill.com/ or explore https://vault.jamesburchill.com/projects/. For project enquiries, visit https://jamesmediagroup.ca/services/#contact. Public information only. No bookings, purchases, holds, binding quotes or commitments. Contact a human directly for decisions.",
   "version": "0.1.0-rc.7",
   "supportedInterfaces": [
     {
@@ -51,7 +51,7 @@
     {
       "id": "info-2",
       "name": "Background",
-      "description": "James Burchill builds intelligent business systems. He is Principal & Systems Architect at James Media Group and CTO of Tooljar. Over four decades he has founded companies, led engineering teams, written three bestselling books and taught more than 35,000 learners. His research on The Programmable Business asks a practical question. How much of a business can we teach software to run, and how much should we?",
+      "description": "James Burchill is an entrepreneur, best-selling author, instructor, software engineer and CTO at Tooljar. As Principal & Systems Architect at James Media Group, he builds intelligent business systems. Over four decades he has founded companies, led engineering teams, written three bestselling books and taught more than 35,000 learners. His research on The Programmable Business asks a practical question. How much of a business can we teach software to run, and how much should we?",
       "tags": [
         "background",
         "bio",
@@ -157,7 +157,7 @@
     {
       "id": "info-11",
       "name": "Consulting and services",
-      "description": "James Media Group helps established founder-led businesses resolve costly bottlenecks and difficult technology decisions. We design intelligent business systems. Start with the decision your team keeps bringing back to you. We offer technology consulting, systems architecture, custom software, AI integration, workflow automation and documentation. JMG Studio produces practical lessons, JMG Press organizes them into training libraries and JMG Drift is a pilot for spotting outdated instructions. Strategic Discovery starts from $9,750. Implementation is priced separately and is optional. A clear brief can be scoped directly.",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. When a business outgrows its internal systems, we work with the team to simplify complex processes, reduce costs and improve quality. We look at what can be improved with existing tools and where new software would help. We offer technology consulting, systems architecture, custom software, AI integration, workflow automation and documentation. JMG Studio produces practical lessons, JMG Press organizes them into training libraries and JMG Drift is a pilot for spotting outdated instructions. Strategic Discovery starts from $9,750. Implementation is priced separately and is optional. A clear brief can be scoped directly.",
       "tags": [
         "services",
         "consulting",
@@ -170,7 +170,13 @@
         "dependency",
         "bottleneck",
         "approvals",
-        "outgrown"
+        "outgrown",
+        "internal",
+        "friction",
+        "operational",
+        "streamline",
+        "simplify",
+        "processes"
       ]
     },
     {
@@ -217,7 +223,7 @@
     {
       "id": "info-15",
       "name": "Systems architecture",
-      "description": "Observe, understand, act and verify. For example, a system can spot a quote due at noon, check whether the rep is away, alert a backup and verify that the quote went out. JMG designs the architecture around the decisions people can delegate and the approvals they keep.",
+      "description": "An intelligent business system can observe, understand, act and verify. For example, it can compare two financial records, identify a discrepancy, flag it for review and verify that the figures agree after correction. JMG designs the architecture around your processes, including the checks and approvals your team needs.",
       "tags": [
         "systems",
         "architecture",
@@ -247,7 +253,7 @@
     {
       "id": "info-17",
       "name": "Workflow automation",
-      "description": "James Media Group connects the tools your team uses and automates repetitive work. For example, a backup rep can handle a quote while the owner sees only discounts that exceed the rep’s authority. We can also coordinate AI agents and flag exceptions.",
+      "description": "James Media Group connects internal systems and automates repetitive work. For example, a finance team can enter information once, reuse it across systems and review exceptions instead of checking every entry by hand. We can also coordinate AI agents.",
       "tags": [
         "automation",
         "workflows",
@@ -482,7 +488,7 @@
     {
       "id": "info-34",
       "name": "Recognizing Drift",
-      "description": "James often asks when a reminder becomes useless. If you promised delivery on Friday and the last truck leaves on Wednesday, a Friday alert is perfectly accurate and two days too late. AI can help spot a changed shipping cutoff in an email. The part that fascinates James is deciding which change matters while someone can still do something about it.",
+      "description": "James often asks when a reminder becomes useless. If a financial report needs two days of review, a reminder on the due date is too late. A useful check on Wednesday might be whether every account has been reconciled before the review begins. AI can help spot a change in the requirements while someone still has time to act.",
       "tags": [
         "drift",
         "analysis",
