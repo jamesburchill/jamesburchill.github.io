@@ -40,7 +40,7 @@ for key, item in json.loads((root / 'products.json').read_text(), object_pairs_h
     <h2>{name}</h2>
     <p>{escape(item["description"])}</p>
     {note}
-    <a class="button" rel="sponsored nofollow" href="/try/{slug(key)}/">Try {name} <span aria-hidden="true">↗</span></a>
+    <a class="button" rel="sponsored nofollow noopener" href="/try/{slug(key)}/" target="_blank" aria-description="Opens in a new tab">Try {name} <span aria-hidden="true">↗</span></a>
   </article>''')
     links = [f'href="{link(item["url"])}"']
     for source, url in item['sources'].items():

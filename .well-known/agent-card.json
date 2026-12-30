@@ -157,7 +157,7 @@
     {
       "id": "info-11",
       "name": "Consulting and services",
-      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. When a business outgrows its internal systems, we work with the team to simplify complex processes, reduce costs and improve quality. We look at what can be improved with existing tools and where new software would help. We offer technology consulting, systems architecture, custom software, AI integration, workflow automation and documentation. JMG Studio produces practical lessons, JMG Press organizes them into training libraries and JMG Drift is a pilot for spotting outdated instructions. Strategic Discovery starts from $9,750. Implementation is priced separately and is optional. A clear brief can be scoped directly.",
+      "description": "James Media Group builds intelligent business systems for established, founder-led businesses. We simplify internal systems, reduce repetitive work and improve quality. We offer technology consulting, systems architecture, custom software, AI integration, workflow automation and documentation. JMG Studio produces practical lessons, JMG Press organizes them into training libraries and JMG Drift is a pilot for spotting outdated instructions. See https://jamesmediagroup.ca/#approach for our approach. Strategic Discovery starts from $9,750. Implementation is priced separately and is optional. A clear brief can be scoped directly.",
       "tags": [
         "services",
         "consulting",
@@ -275,7 +275,7 @@
     {
       "id": "info-19",
       "name": "Examples of work",
-      "description": "JMG has three open-source projects. Driftinel flags commitments in correspondence. RememberThis.Email turns messages into reminders. Bookkeeper Bound extracts expenses for review against receipts and invoices. The services page also has four illustrative consulting scenarios.",
+      "description": "JMG has three open-source projects. Driftinel flags commitments in correspondence. RememberThis.Email turns messages into reminders. Bookkeeper Bound extracts expenses for review against receipts and invoices. The service pages use illustrative examples, including project planning, client onboarding and updating a payment guide. These examples describe possible applications, not client results.",
       "tags": [
         "examples",
         "scenarios",

@@ -15,7 +15,7 @@
   <main>
     <h1>Continue to $name</h1>
     <p>$disclosure</p>
-    <a id="partner" rel="sponsored nofollow" $links>Visit $host</a>
+    <a id="partner" rel="sponsored nofollow noopener" $links target="_blank" aria-description="Opens in a new tab">Visit $host</a>
   </main>
   <script src="../redirect.js"></script>
 </body>

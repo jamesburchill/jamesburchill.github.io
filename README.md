@@ -4,6 +4,8 @@ Personal site for James Burchill, systems architect, entrepreneur, author and in
 
 The homepage, MCP pages and book use redesign.css and navigation.js. Refresh their 12-character SHA-256 query strings together on all affected pages including the try catalogue template when edited. Keep the portrait, sharing graphic, manifest and book download in place. Retired marketing pages are unindexed and direct existing users to support.
 
+Links to other web hosts, including subdomains and partner redirects, open in a new tab. Keep local pages, fragments and email links in place. Preserve referral disclosures and tracking URLs.
+
 ## Local preview
 
 From the repository root:
