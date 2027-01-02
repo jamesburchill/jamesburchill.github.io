@@ -72,3 +72,7 @@ The /agent/ directory mirrors the permanent public question links in https://age
 The directory links both copies of the profile and A2A card. The public /.well-known/agent-card.json mirrors the agent host. Remove the website copy before disabling A2A.
 
 Use the approved 000 representatives/publish.py workflow for the shared commercial source. Preserve the jmg HTML markers and directory headings. Direct HTML edits do not update Bailey. The public directory links all eleven permanent questions. Keep the searchable summaries, social preview, prices where applicable and both JSON mirrors aligned with the deployed representative.
+
+## Missing pages
+
+Keep 404.html root-relative for nested missing paths. Verify a genuine 404 after publishing. The parkedproject route uses an HTML refresh and accessible link. Publish and verify the Vault Explore destination first.
