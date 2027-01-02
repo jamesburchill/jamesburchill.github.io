@@ -585,6 +585,137 @@
         "frequencies",
         "proximity"
       ]
+    },
+    {
+      "id": "info-41",
+      "name": "Connect to James’s writing",
+      "description": "Connect a compatible assistant to https://mcp.jamesburchill.com to search James’s published writing and follow the original sources. No separate account or API key from James is needed. The setup guide includes instructions for Claude.",
+      "tags": [
+        "public",
+        "mcp",
+        "server",
+        "claude",
+        "chatgpt",
+        "writing",
+        "connection",
+        "vault"
+      ]
+    },
+    {
+      "id": "info-42",
+      "name": "MCP privacy",
+      "description": "James’s public MCP service receives tool requests and connection information. It processes search terms in memory. Leave private information out of requests. Your AI provider has its own privacy policy.",
+      "tags": [
+        "mcp",
+        "privacy",
+        "search",
+        "terms",
+        "data",
+        "retention"
+      ]
+    },
+    {
+      "id": "info-43",
+      "name": "Tools James recommends",
+      "description": "James recommends Pocket for recording and summarizing conversations and Wispr Flow for dictation. James may earn a commission on Pocket purchases or receive a free month of Wispr Flow Pro. His recommendations page explains both referrals.",
+      "tags": [
+        "tools",
+        "recommended",
+        "recommendations",
+        "pocket",
+        "wispr",
+        "flow",
+        "dictation",
+        "recorder"
+      ]
+    },
+    {
+      "id": "info-44",
+      "name": "How JMG works",
+      "description": "JMG starts by watching how work gets done. The team looks for steps you can remove, systems you can connect and tasks you can make repeatable before recommending new software.",
+      "tags": [
+        "approach",
+        "processes",
+        "clients",
+        "methodology"
+      ]
+    },
+    {
+      "id": "info-45",
+      "name": "Who leads your project",
+      "description": "James Burchill, JMG’s principal and systems architect, leads your engagement. He has worked across finance, fintech, banking, manufacturing and retail.",
+      "tags": [
+        "who",
+        "leads",
+        "engagement",
+        "project",
+        "team",
+        "working",
+        "with",
+        "james"
+      ]
+    },
+    {
+      "id": "info-46",
+      "name": "Invoice approval example",
+      "description": "In this example, invoices over $5,000 need a second approval. See how that changes the instructions for a $6,200 invoice in the supplier payment guide.",
+      "tags": [
+        "invoice",
+        "payment",
+        "guide",
+        "approval",
+        "example",
+        "walkthrough"
+      ]
+    },
+    {
+      "id": "info-47",
+      "name": "Recent writing",
+      "description": "The Vault lists James’s latest essays and field notes, newest first. Open the writing index to see what he has published recently.",
+      "tags": [
+        "recent",
+        "latest",
+        "writing",
+        "articles",
+        "essays",
+        "posts",
+        "published"
+      ]
+    },
+    {
+      "id": "info-48",
+      "name": "James on LinkedIn",
+      "description": "Visit James Burchill’s LinkedIn profile for his professional background and updates.",
+      "tags": [
+        "linkedin",
+        "james",
+        "professional",
+        "profile"
+      ]
+    },
+    {
+      "id": "info-49",
+      "name": "James on GitHub",
+      "description": "James’s GitHub profile lists his public repositories. The Vault’s Workbench also explains selected projects.",
+      "tags": [
+        "github",
+        "profile",
+        "repositories",
+        "james"
+      ]
+    },
+    {
+      "id": "info-50",
+      "name": "The 25-50-100 rule",
+      "description": "James suggests 25 words to inform, 50 to explain and 100 to ask for a decision. The point is to respect the reader’s time.",
+      "tags": [
+        "25",
+        "50",
+        "100",
+        "rule",
+        "writing",
+        "messages"
+      ]
     }
   ]
 }

@@ -153,7 +153,7 @@
     {
       "title": "Initial conversation",
       "description": "James personally selects the engagements he undertakes. You can enquire without buying anything. James may invite you to a short introductory conversation at no charge to see whether there’s a mutual fit. You and James then decide whether to proceed. There’s no obligation. The introduction includes no advice, estimate or written follow-up. You cannot book an introduction. The written Clarity Brief comes with the $987 Strategic Advisory Review.",
-      "url": "https://jamesmediagroup.ca/services/#conversation-summary",
+      "url": "https://jamesmediagroup.ca/services/#contact",
       "keywords": "preliminary call free report receive"
     },
     {
@@ -251,6 +251,66 @@
       "description": "James Media Group builds custom systems that monitor movement, light, temperature, radio frequencies and proximity. They can alert you when conditions change or a signal goes quiet. Telemetry Sentinel is one example.",
       "url": "https://jamesmediagroup.ca/services/remote-monitoring/",
       "keywords": "telemetry sentinel remote monitoring sensors environmental equipment movement light temperature radio frequencies proximity"
+    },
+    {
+      "title": "Connect to James’s writing",
+      "description": "Connect a compatible assistant to https://mcp.jamesburchill.com to search James’s published writing and follow the original sources. No separate account or API key from James is needed. The setup guide includes instructions for Claude.",
+      "url": "https://jamesburchill.com/mcp/",
+      "keywords": "public mcp server claude chatgpt writing connection vault"
+    },
+    {
+      "title": "MCP privacy",
+      "description": "James’s public MCP service receives tool requests and connection information. It processes search terms in memory. Leave private information out of requests. Your AI provider has its own privacy policy.",
+      "url": "https://jamesburchill.com/mcp/privacy/",
+      "keywords": "mcp privacy search terms data retention"
+    },
+    {
+      "title": "Tools James recommends",
+      "description": "James recommends Pocket for recording and summarizing conversations and Wispr Flow for dictation. James may earn a commission on Pocket purchases or receive a free month of Wispr Flow Pro. His recommendations page explains both referrals.",
+      "url": "https://jamesburchill.com/try/",
+      "keywords": "tools recommended recommendations pocket wispr flow dictation recorder"
+    },
+    {
+      "title": "How JMG works",
+      "description": "JMG starts by watching how work gets done. The team looks for steps you can remove, systems you can connect and tasks you can make repeatable before recommending new software.",
+      "url": "https://jamesmediagroup.ca/#approach",
+      "keywords": "approach processes clients methodology"
+    },
+    {
+      "title": "Who leads your project",
+      "description": "James Burchill, JMG’s principal and systems architect, leads your engagement. He has worked across finance, fintech, banking, manufacturing and retail.",
+      "url": "https://jamesmediagroup.ca/#about-title",
+      "keywords": "who leads engagement project team working with james"
+    },
+    {
+      "title": "Invoice approval example",
+      "description": "In this example, invoices over $5,000 need a second approval. See how that changes the instructions for a $6,200 invoice in the supplier payment guide.",
+      "url": "https://jamesmediagroup.ca/services/knowledge-systems/#example",
+      "keywords": "invoice payment guide approval example walkthrough"
+    },
+    {
+      "title": "Recent writing",
+      "description": "The Vault lists James’s latest essays and field notes, newest first. Open the writing index to see what he has published recently.",
+      "url": "https://vault.jamesburchill.com/content/",
+      "keywords": "recent latest writing articles essays posts published"
+    },
+    {
+      "title": "James on LinkedIn",
+      "description": "Visit James Burchill’s LinkedIn profile for his professional background and updates.",
+      "url": "https://www.linkedin.com/in/jamesburchill/",
+      "keywords": "linkedin james professional profile"
+    },
+    {
+      "title": "James on GitHub",
+      "description": "James’s GitHub profile lists his public repositories. The Vault’s Workbench also explains selected projects.",
+      "url": "https://github.com/jamesburchill",
+      "keywords": "github profile repositories james"
+    },
+    {
+      "title": "The 25-50-100 rule",
+      "description": "James suggests 25 words to inform, 50 to explain and 100 to ask for a decision. The point is to respect the reader’s time.",
+      "url": "https://vault.jamesburchill.com/content/2026/12/the-25-50-100-rule/",
+      "keywords": "25 50 100 rule writing messages"
     }
   ],
   "capabilities": [
@@ -294,7 +354,17 @@
     "Bookkeeper Bound",
     "Open-source projects",
     "Existing product help",
-    "Remote monitoring"
+    "Remote monitoring",
+    "Connect to James’s writing",
+    "MCP privacy",
+    "Tools James recommends",
+    "How JMG works",
+    "Who leads your project",
+    "Invoice approval example",
+    "Recent writing",
+    "James on LinkedIn",
+    "James on GitHub",
+    "The 25-50-100 rule"
   ],
   "interfaces": [
     {
