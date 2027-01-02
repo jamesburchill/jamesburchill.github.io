@@ -245,6 +245,12 @@
       "description": "For an existing service, use your usual support channel or email info@jamesmediagroup.ca. For self-hosted software, follow the setup and troubleshooting instructions in the repositories listed at https://vault.jamesburchill.com/projects/#open-source",
       "url": "https://jamesmediagroup.ca/#support",
       "keywords": "existing product support"
+    },
+    {
+      "title": "Remote monitoring",
+      "description": "James Media Group builds custom systems that monitor movement, light, temperature, radio frequencies and proximity. They can alert you when conditions change or a signal goes quiet. Telemetry Sentinel is one example.",
+      "url": "https://jamesmediagroup.ca/services/remote-monitoring/",
+      "keywords": "telemetry sentinel remote monitoring sensors environmental equipment movement light temperature radio frequencies proximity"
     }
   ],
   "capabilities": [
@@ -287,7 +293,8 @@
     "RememberThis.Email",
     "Bookkeeper Bound",
     "Open-source projects",
-    "Existing product help"
+    "Existing product help",
+    "Remote monitoring"
   ],
   "interfaces": [
     {
